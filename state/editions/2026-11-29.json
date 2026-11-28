@@ -1,0 +1,10 @@
+{
+  "verdict": "A near-empty day: the feed is dominated by Luma AI marketing-blog SEO filler, and nothing meets the bar for a working VFX/pipeline reader.",
+  "stories": [],
+  "usage": {
+    "input_tokens": 4342,
+    "output_tokens": 76
+  },
+  "candidate_count": 18,
+  "editorial_stories": false
+}

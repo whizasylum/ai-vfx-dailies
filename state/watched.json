@@ -8954,10 +8954,46 @@
    "duration_s": 37,
    "published": false,
    "reason_if_low": "under 90s (37s)"
+  },
+  "mZAx6MsriPw": {
+   "title": "New Tripo AI H3.5 \u2014 Image-to-3D Finally Gets the Details Right",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/mZAx6MsriPw",
+   "at": "2026-11-28T23:20:02.532225+00:00",
+   "duration_s": 40,
+   "published": false,
+   "reason_if_low": "under 90s (40s)"
+  },
+  "vumaM0pH_nQ": {
+   "title": "GTA 6 on PC in 3 Days With Claude? It Was Running at 14 FPS",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/vumaM0pH_nQ",
+   "at": "2026-11-28T23:20:02.813701+00:00",
+   "duration_s": 50,
+   "published": false,
+   "reason_if_low": "under 90s (50s)"
+  },
+  "NTLetJ32XPE": {
+   "title": "This Cheap AI Video Model Keeps Your Robot the Same in Every Shot | Higgsfield MAGI-2",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/NTLetJ32XPE",
+   "at": "2026-11-28T23:20:03.092271+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "__cMZ9LKjAg": {
+   "title": "This Quality for $0.08 a Second? A Selfie Ad From Two Photos | Higgsfield MAGI-2",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/__cMZ9LKjAg",
+   "at": "2026-11-28T23:20:03.168741+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
   }
  },
  "quota": {
   "date": "2026-11-28",
-  "minutes": 90.69999999999999
+  "minutes": 178.56666666666666
  }
 }
