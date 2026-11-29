@@ -8990,10 +8990,28 @@
    "duration_s": 34,
    "published": false,
    "reason_if_low": "under 90s (34s)"
+  },
+  "i7FtBoE44V0": {
+   "title": "Claude Fable 5.2 Made an Open-World Game in One 300KB HTML File?",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/i7FtBoE44V0",
+   "at": "2026-11-29T23:41:44.104650+00:00",
+   "duration_s": 40,
+   "published": false,
+   "reason_if_low": "under 90s (40s)"
+  },
+  "3GhEz2qNlgQ": {
+   "title": "He Vibe Coded Slotbound \u2014 $1.3M in Its First Week",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/3GhEz2qNlgQ",
+   "at": "2026-11-29T23:41:44.237198+00:00",
+   "duration_s": 52,
+   "published": false,
+   "reason_if_low": "under 90s (52s)"
   }
  },
  "quota": {
-  "date": "2026-11-28",
-  "minutes": 178.56666666666666
+  "date": "2026-11-29",
+  "minutes": 28.883333333333333
  }
 }

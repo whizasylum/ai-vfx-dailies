@@ -1,0 +1,10 @@
+{
+  "verdict": "Thin, low-substance day dominated by vendor blog marketing; nothing here warrants the reader's time.",
+  "stories": [],
+  "usage": {
+    "input_tokens": 2264,
+    "output_tokens": 56
+  },
+  "candidate_count": 3,
+  "editorial_stories": false
+}

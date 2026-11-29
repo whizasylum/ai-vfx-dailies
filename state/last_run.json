@@ -1,27 +1,27 @@
 {
-  "at": "2026-11-28T23:20:05.738852+00:00",
+  "at": "2026-11-29T23:41:47.566307+00:00",
   "ratings": {
-    "total": 58,
-    "up": 56,
+    "total": 60,
+    "up": 58,
     "down": 2,
     "sources_adjusted": 10,
-    "terms_learned": 9
+    "terms_learned": 11
   },
-  "raw": 151,
-  "candidates": 18,
+  "raw": 125,
+  "candidates": 3,
   "stories": 0,
   "usage": {
-    "input_tokens": 4342,
-    "output_tokens": 76
+    "input_tokens": 2264,
+    "output_tokens": 56
   },
   "video_watch": {
-    "candidates": 11,
+    "candidates": 7,
     "watched": 0,
     "published": 0,
-    "rejected": 4,
+    "rejected": 2,
     "deferred": 0,
-    "errors": 5,
-    "already_watched": 2
+    "errors": 2,
+    "already_watched": 3
   },
   "problems": [
     {

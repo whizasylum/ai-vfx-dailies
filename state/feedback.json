@@ -245,7 +245,9 @@
     "work"
    ],
    "via": "page",
-   "issue_ids": []
+   "issue_ids": [
+    67
+   ]
   },
   {
    "story_id": "f074f3fc73",
@@ -1680,6 +1682,66 @@
    "via": "page",
    "issue_ids": [
     65
+   ]
+  },
+  {
+   "story_id": "dee5b1be14",
+   "at": "2026-11-29T23:38:58.374435+00:00",
+   "vote": 1,
+   "headline": "BOT VFX used FLUX.2 Klein and Wan inside a Maya-Nuke pipeline for Young Washington",
+   "sources": [
+    "CG Channel"
+   ],
+   "channel": "b",
+   "terms": [
+    "bot",
+    "concrete",
+    "example",
+    "existing",
+    "flux.2",
+    "generative",
+    "inside",
+    "integrated",
+    "it.",
+    "klein",
+    "maya",
+    "maya-nuke",
+    "nuke",
+    "pipeline"
+   ],
+   "via": "page",
+   "issue_ids": [
+    69
+   ]
+  },
+  {
+   "story_id": "02ac470c59",
+   "at": "2026-11-29T23:38:58.374464+00:00",
+   "vote": 1,
+   "headline": "Luma AI adds Brand Kit and Character Library for consistent generation",
+   "sources": [
+    "Luma AI"
+   ],
+   "channel": "r",
+   "terms": [
+    "adoption.",
+    "before",
+    "brand",
+    "character",
+    "consistency",
+    "consistent",
+    "detail",
+    "generation",
+    "kit",
+    "library",
+    "luma",
+    "matter",
+    "needs",
+    "production"
+   ],
+   "via": "page",
+   "issue_ids": [
+    68
    ]
   }
  ]
