@@ -1,0 +1,59 @@
+{
+  "verdict": "A quiet day: mostly arXiv research chaff with no production pathway, a couple of DCC release notes worth a glance, and one Runway announcement too thin to evaluate yet.",
+  "stories": [
+    {
+      "headline": "OctaneRender 2027.1 adds neural rendering, SDF-to-mesh baking, new Physical Optics material",
+      "body": "Otoy shipped a major OctaneRender release with a built-in neural rendering mode, a tool to bake signed distance fields to mesh, and a new Physical Optics material for more accurate light interaction. Full changelog available on CG Channel. This is a GPU renderer update, not a plugin announcement, so direct relevance depends on whether Octane sits in the reader's pipeline already.",
+      "why": "Renderer-level neural rendering and SDF baking could affect lookdev workflows if Octane is in the stack.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Cinema 4D 2027.1 adds Agentic licenses and ties into Maxon's new generative AI platform",
+      "body": "Maxon's latest Cinema 4D release introduces new Agentic licenses and integrates with a new online generative AI platform from Maxon. Details on what the agentic workflows actually do and licensing cost are thin in available coverage. Relevant mainly to studios running C4D pipelines who need to understand licensing implications before using it on client work.",
+      "why": "New licence tier and AI platform tie-in affects whether C4D stays usable on client work.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "METATAILOR 3.0 adds real-time rigidity brush and a Blender plugin for cloth rigging",
+      "body": "METATAILOR 3.0 launched with a Real-time Rigidity Brush for armor and hard-surface clothing parts, physics painting, faster clothing layers, a Blender plugin, and a CLI with MCP support. Aimed at reducing manual skin-weighting work for 3D garments. Available now according to the vendor; no pricing or licence terms given in coverage.",
+      "why": "A DCC-integrated tool that could cut cloth rigging time, worth a look if garment work is in scope.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "80 Level",
+          "url": "https://80.lv/articles/metatailor-3-0-wants-to-make-skin-weighting-3d-clothes-a-thing-of-the-past",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://cdn.80.lv/api/upload/post/42423/images/6b0dec6435f7b/cover_800x800.png"
+    }
+  ],
+  "usage": {
+    "input_tokens": 19241,
+    "output_tokens": 917
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T23:41:47.566307+00:00",
+  "at": "2026-12-01T08:20:47.268461+00:00",
   "ratings": {
     "total": 60,
     "up": 58,
@@ -7,21 +7,21 @@
     "sources_adjusted": 10,
     "terms_learned": 11
   },
-  "raw": 125,
-  "candidates": 3,
-  "stories": 0,
+  "raw": 204,
+  "candidates": 60,
+  "stories": 3,
   "usage": {
-    "input_tokens": 2264,
-    "output_tokens": 56
+    "input_tokens": 19241,
+    "output_tokens": 917
   },
   "video_watch": {
-    "candidates": 7,
+    "candidates": 5,
     "watched": 0,
     "published": 0,
     "rejected": 2,
     "deferred": 0,
-    "errors": 2,
-    "already_watched": 3
+    "errors": 3,
+    "already_watched": 0
   },
   "problems": [
     {

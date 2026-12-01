@@ -9008,10 +9008,28 @@
    "duration_s": 52,
    "published": false,
    "reason_if_low": "under 90s (52s)"
+  },
+  "P6hjbT6pOFo": {
+   "title": "BUILD VIRTUAL WORLDS WITH PROJECT GENIE",
+   "channel": "Curious Refuge",
+   "url": "https://www.youtube.com/shorts/P6hjbT6pOFo",
+   "at": "2026-12-01T08:20:43.753255+00:00",
+   "duration_s": 61,
+   "published": false,
+   "reason_if_low": "under 90s (61s)"
+  },
+  "v8N9nXAFIU8": {
+   "title": "BLACK FRIDAY SALE IS LIVE",
+   "channel": "Curious Refuge",
+   "url": "https://www.youtube.com/shorts/v8N9nXAFIU8",
+   "at": "2026-12-01T08:20:43.862816+00:00",
+   "duration_s": 11,
+   "published": false,
+   "reason_if_low": "under 90s (11s)"
   }
  },
  "quota": {
-  "date": "2026-11-29",
-  "minutes": 28.883333333333333
+  "date": "2026-12-01",
+  "minutes": 30.78333333333333
  }
 }

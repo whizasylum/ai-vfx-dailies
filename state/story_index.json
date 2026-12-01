@@ -1,53 +1,4 @@
 {
- "e9f631ad14": {
-  "headline": "MiniMax-H3 video model gets ComfyUI workflows and LoRA speed/detail sliders",
-  "sources": [
-   "HF image-to-video",
-   "HF text-to-video"
-  ],
-  "channel": "r",
-  "terms": [
-   "comfyui",
-   "controlnet",
-   "detail",
-   "kind",
-   "last-frame",
-   "lora",
-   "minimax-h3",
-   "node",
-   "pipeline",
-   "quickly.",
-   "sliders",
-   "speed",
-   "support",
-   "thing"
-  ],
-  "at": "2026-11-10T01:07:41.410914+00:00"
- },
- "15c7caa5a2": {
-  "headline": "Framestore builds in-house AI tools for Sky Christmas campaign VFX",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "bespoke",
-   "builds",
-   "campaign",
-   "christmas",
-   "delivery",
-   "details",
-   "even",
-   "facility",
-   "framestore",
-   "in-house",
-   "real",
-   "shipping",
-   "signal",
-   "sky"
-  ],
-  "at": "2026-11-10T01:07:41.410945+00:00"
- },
  "aa8a6e5567": {
   "headline": "Blender 5.3 ships with node-powered physics and remote asset library access",
   "sources": [
@@ -1071,5 +1022,77 @@
    "proven"
   ],
   "at": "2026-11-28T01:02:50.597776+00:00"
+ },
+ "e699d566bc": {
+  "headline": "OctaneRender 2027.1 adds neural rendering, SDF-to-mesh baking, new Physical Optics material",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "affect",
+   "baking",
+   "could",
+   "lookdev",
+   "material",
+   "neural",
+   "octane",
+   "octanerender",
+   "optics",
+   "physical",
+   "renderer-level",
+   "rendering",
+   "sdf",
+   "sdf-to-mesh"
+  ],
+  "at": "2026-12-01T08:20:45.772044+00:00"
+ },
+ "3bd99325a5": {
+  "headline": "Cinema 4D 2027.1 adds Agentic licenses and ties into Maxon's new generative AI platform",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "affects",
+   "agentic",
+   "c4d",
+   "cinema",
+   "client",
+   "generative",
+   "licence",
+   "licenses",
+   "maxon",
+   "platform",
+   "stays",
+   "tie-in",
+   "tier",
+   "ties"
+  ],
+  "at": "2026-12-01T08:20:45.772068+00:00"
+ },
+ "d2727d9e42": {
+  "headline": "METATAILOR 3.0 adds real-time rigidity brush and a Blender plugin for cloth rigging",
+  "sources": [
+   "80 Level"
+  ],
+  "channel": "r",
+  "terms": [
+   "blender",
+   "brush",
+   "cloth",
+   "could",
+   "cut",
+   "dcc-integrated",
+   "garment",
+   "metatailor",
+   "plugin",
+   "real-time",
+   "rigging",
+   "rigidity",
+   "scope.",
+   "time"
+  ],
+  "at": "2026-12-01T08:20:45.772080+00:00"
  }
 }
