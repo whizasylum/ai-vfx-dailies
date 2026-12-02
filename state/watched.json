@@ -9026,10 +9026,46 @@
    "duration_s": 11,
    "published": false,
    "reason_if_low": "under 90s (11s)"
+  },
+  "Xs7qeWsQtIw": {
+   "title": "THE FASTEST AI VIDEO UPSCALE TOOL",
+   "channel": "Curious Refuge",
+   "url": "https://www.youtube.com/shorts/Xs7qeWsQtIw",
+   "at": "2026-12-02T14:51:15.264679+00:00",
+   "duration_s": 40,
+   "published": false,
+   "reason_if_low": "under 90s (40s)"
+  },
+  "gFJPMUqgTuA": {
+   "title": "Claude in Blender Shocked a 3D Artist With 10 Years of Experience",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/gFJPMUqgTuA",
+   "at": "2026-12-02T14:51:15.500677+00:00",
+   "duration_s": 45,
+   "published": false,
+   "reason_if_low": "under 90s (45s)"
+  },
+  "Yw9iZ1bCOz0": {
+   "title": "AI Video Editing on a Timeline | Higgsfield Editing Room",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/Yw9iZ1bCOz0",
+   "at": "2026-12-02T14:51:15.576318+00:00",
+   "duration_s": 38,
+   "published": false,
+   "reason_if_low": "under 90s (38s)"
+  },
+  "lo6ETjCD5rA": {
+   "title": "Film Once, Change Everything | Higgsfield Editing Room",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/lo6ETjCD5rA",
+   "at": "2026-12-02T14:51:15.654433+00:00",
+   "duration_s": 60,
+   "published": false,
+   "reason_if_low": "under 90s (60s)"
   }
  },
  "quota": {
-  "date": "2026-12-01",
-  "minutes": 30.78333333333333
+  "date": "2026-12-02",
+  "minutes": 37.5
  }
 }

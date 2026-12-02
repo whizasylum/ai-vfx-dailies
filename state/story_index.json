@@ -1,196 +1,4 @@
 {
- "aa8a6e5567": {
-  "headline": "Blender 5.3 ships with node-powered physics and remote asset library access",
-  "sources": [
-   "Blender"
-  ],
-  "channel": "r",
-  "terms": [
-   "access",
-   "adopt",
-   "asset",
-   "blender",
-   "free",
-   "friction.",
-   "library",
-   "licence",
-   "likely",
-   "node-powered",
-   "open-source",
-   "physics",
-   "remote",
-   "studios"
-  ],
-  "at": "2026-11-10T22:49:15.411940+00:00"
- },
- "89cc0a7c8c": {
-  "headline": "Chaos Corona 16 adds relighting of Gaussian Splats for 3ds Max and Cinema 4D",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "r",
-  "terms": [
-   "asset",
-   "becoming",
-   "chaos",
-   "cinema",
-   "commercial",
-   "corona",
-   "dcc",
-   "format.",
-   "gaussian",
-   "lit",
-   "max",
-   "relighting",
-   "renderable",
-   "renderers"
-  ],
-  "at": "2026-11-10T22:49:15.411963+00:00"
- },
- "83942bbb26": {
-  "headline": "OctaneRender 2027.1 beta adds an MCP server for AI tool scene building",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "r",
-  "terms": [
-   "agent-driven",
-   "assembly",
-   "beta",
-   "building",
-   "inside",
-   "mcp",
-   "octanerender",
-   "opens",
-   "path",
-   "production",
-   "real",
-   "renderer.",
-   "scene",
-   "server"
-  ],
-  "at": "2026-11-10T22:49:15.411977+00:00"
- },
- "16bad01b11": {
-  "headline": "ComfyUI v0.45.0 adds Pika H3 Flex and soundtrack/SFX partner nodes",
-  "sources": [
-   "ComfyUI"
-  ],
-  "channel": "r",
-  "terms": [
-   "audio",
-   "comfyui",
-   "deployable",
-   "existing",
-   "flex",
-   "generation",
-   "inside",
-   "nodes",
-   "partner",
-   "pika",
-   "pipeline.",
-   "sfx",
-   "soundtrack",
-   "v0.45.0"
-  ],
-  "at": "2026-11-10T22:49:15.411989+00:00"
- },
- "00eb54db2d": {
-  "headline": "Adobe ships After Effects 27.0 with agentic AI Assistant and updated 3D toolset",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "r",
-  "terms": [
-   "adobe",
-   "affects",
-   "after",
-   "agentic",
-   "assistant",
-   "before",
-   "checking",
-   "client",
-   "comp",
-   "data-handling",
-   "details",
-   "effects",
-   "licence",
-   "need"
-  ],
-  "at": "2026-11-10T22:49:15.412002+00:00"
- },
- "ef1f99d6f7": {
-  "headline": "Adobe ships Photoshop 28.0 with AI relighting and trace erase",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "r",
-  "terms": [
-   "adobe",
-   "could",
-   "erase",
-   "fixup",
-   "holds",
-   "matte",
-   "painting",
-   "photoshop",
-   "relighting",
-   "scrutiny.",
-   "speed",
-   "texture",
-   "trace",
-   "under"
-  ],
-  "at": "2026-11-10T22:49:15.412012+00:00"
- },
- "ae567f8590": {
-  "headline": "Framestore details VFX and animation work on Project Hail Mary",
-  "sources": [
-   "Art of VFX"
-  ],
-  "channel": "b",
-  "terms": [
-   "animation",
-   "breakdown",
-   "concrete",
-   "detail",
-   "details",
-   "facility",
-   "framestore",
-   "hail",
-   "kind",
-   "major",
-   "mary",
-   "project",
-   "studio",
-   "studying."
-  ],
-  "at": "2026-11-10T22:49:15.412022+00:00"
- },
- "5cb1c08acc": {
-  "headline": "DNEG wins appeal in Coyote vs. Acme legal dispute",
-  "sources": [
-   "VFX Voice"
-  ],
-  "channel": "b",
-  "terms": [
-   "acme",
-   "affect",
-   "appeal",
-   "assess",
-   "contract",
-   "could",
-   "coyote",
-   "detail",
-   "dispute",
-   "dneg",
-   "facility",
-   "impact.",
-   "involving",
-   "legal"
-  ],
-  "at": "2026-11-10T22:49:15.412035+00:00"
- },
  "8ac8462162": {
   "headline": "Blender 5.3 adds native 3D Gaussian Splatting and DLSS denoising",
   "sources": [
@@ -1094,5 +902,101 @@
    "time"
   ],
   "at": "2026-12-01T08:20:45.772080+00:00"
+ },
+ "2e917bfb29": {
+  "headline": "Kling 4.0 now outputs 4K with 10-bit HDR, no upscale pass needed",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "r",
+  "terms": [
+   "already",
+   "any",
+   "bit",
+   "hdr",
+   "hdr-conform",
+   "kling",
+   "needed",
+   "output.",
+   "outputs",
+   "pass",
+   "pipeline",
+   "removes",
+   "step",
+   "upscale"
+  ],
+  "at": "2026-12-02T14:51:16.532469+00:00"
+ },
+ "4d5fa69e80": {
+  "headline": "ComfyUI v0.47.0 adds partner nodes for Tripo, Ideogram 4.6, and Creatify",
+  "sources": [
+   "ComfyUI"
+  ],
+  "channel": "r",
+  "terms": [
+   "additions",
+   "already",
+   "comfy",
+   "comfyui",
+   "creatify",
+   "direct",
+   "ideogram",
+   "nodes",
+   "partner",
+   "pipelines.",
+   "production",
+   "run",
+   "studios",
+   "tripo"
+  ],
+  "at": "2026-12-02T14:51:16.532493+00:00"
+ },
+ "81e67d7bee": {
+  "headline": "Evercast Presenter adds interactive 3D streaming via Miris integration",
+  "sources": [
+   "postPerspective"
+  ],
+  "channel": "r",
+  "terms": [
+   "assets",
+   "change",
+   "client",
+   "could",
+   "evercast",
+   "happens",
+   "integration",
+   "interactive",
+   "miris",
+   "presenter",
+   "promised.",
+   "remote",
+   "review",
+   "streaming"
+  ],
+  "at": "2026-12-02T14:51:16.532502+00:00"
+ },
+ "71405e64ef": {
+  "headline": "Graswald's TEXTUR 1 fashion imagery tool built on FLUX 3",
+  "sources": [
+   "Black Forest Labs"
+  ],
+  "channel": "r",
+  "terms": [
+   "being",
+   "built",
+   "cases.",
+   "fashion",
+   "flux",
+   "garment-accurate",
+   "graswald",
+   "image",
+   "imagery",
+   "productized",
+   "signals",
+   "textur",
+   "texture",
+   "tracking"
+  ],
+  "at": "2026-12-02T14:51:16.532512+00:00"
  }
 }

@@ -1,0 +1,75 @@
+{
+  "verdict": "A quiet day: mostly arXiv research churn and VFX breakdown puff pieces, with a handful of items worth a look -- a ComfyUI release, a Kling update with pipeline implications, and a couple of studio-craft pieces.",
+  "stories": [
+    {
+      "headline": "Kling 4.0 now outputs 4K with 10-bit HDR, no upscale pass needed",
+      "body": "Kling's latest video model version delivers shots at 4K with 10-bit HDR directly, including HDR support at 1080p, removing a separate upscaling step before grading. Vendor-reported with no independent benchmarking in the source. Relevant if Kling output is already entering a studio's pipeline as plate or previs material, since delivery-resolution HDR changes what grading and comp need to do with it.",
+      "why": "Removes an upscale/HDR-conform step for any pipeline already using Kling output.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/kling-40-ai-video-model-now-outputs-4k-10-bit-hdr",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/featured/kling2_16x9.jpg?itok=yXSCdqky"
+    },
+    {
+      "headline": "ComfyUI v0.47.0 adds partner nodes for Tripo, Ideogram 4.6, and Creatify",
+      "body": "The latest ComfyUI release adds a Smart UV node for Tripo, updates the Ideogram nodes to version 4.6 across text-to-image and edit workflows, and introduces a Creatify Boreal-H3 partner node, alongside updated workflow templates. These are deployable node additions to an existing open pipeline tool rather than a new model launch.",
+      "why": "Direct additions to a tool studios already run in production comfy pipelines.",
+      "channel": "r",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "ComfyUI",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Evercast Presenter adds interactive 3D streaming via Miris integration",
+      "body": "Evercast and Miris announced a beta integration letting Evercast Presenter stream interactive 3D assets inside standard video conferencing tools like Zoom, intended for high-fidelity review sessions. Full release is planned for spring 2027. Vendor-announced, pre-release, so capabilities and performance are unverified.",
+      "why": "Could change how remote client review of 3D assets happens, if it ships as promised.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "postPerspective",
+          "url": "https://postperspective.com/evercast-presenter-adds-interactive-3d-through-miris-integration",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Graswald's TEXTUR 1 fashion imagery tool built on FLUX 3",
+      "body": "Graswald AI released TEXTUR 1, a product for on-model fashion imagery built on Black Forest Labs' FLUX 3 Image, claimed to preserve garment detail through generation. This is a vendor blog post with limited technical specifics on licence, cost, or deployment, framed as a customer case study for BFL's model.",
+      "why": "Signals FLUX 3 is being productized for garment-accurate image work, worth tracking for texture/wardrobe use cases.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai/blog/textur1-graswald",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://bfl.ai/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F2gpum2i6%2Fproduction%2F190c1527def0addc75ed641b3afbdc09c741d529-1369x900.png&w=3840&q=75"
+    }
+  ],
+  "usage": {
+    "input_tokens": 17011,
+    "output_tokens": 1047
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}
