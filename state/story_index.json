@@ -1,52 +1,4 @@
 {
- "8ac8462162": {
-  "headline": "Blender 5.3 adds native 3D Gaussian Splatting and DLSS denoising",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "r",
-  "terms": [
-   "asset",
-   "barrier",
-   "blender",
-   "bringing",
-   "denoising",
-   "dlss",
-   "existing",
-   "gaussian",
-   "inside",
-   "lowers",
-   "native",
-   "pipelines.",
-   "scenes",
-   "splatting"
-  ],
-  "at": "2026-11-12T00:02:13.526381+00:00"
- },
- "28148da600": {
-  "headline": "MiniMax-H3 long-video ComfyUI build updated with LoRA sliders",
-  "sources": [
-   "HF text-to-video"
-  ],
-  "channel": "r",
-  "terms": [
-   "build",
-   "clearing",
-   "comfyui",
-   "commercial",
-   "deployable",
-   "generation",
-   "licence",
-   "long-form",
-   "long-video",
-   "lora",
-   "minimax-h3",
-   "need",
-   "sliders",
-   "still"
-  ],
-  "at": "2026-11-12T00:02:13.526404+00:00"
- },
  "5f556c0c5e": {
   "headline": "Hexagon launches Mantis, a camera-mounted on-set 3D capture system for VFX",
   "sources": [
@@ -998,5 +950,98 @@
    "tracking"
   ],
   "at": "2026-12-02T14:51:16.532512+00:00"
+ },
+ "6e028e7caf": {
+  "headline": "BOT VFX used generative AI alongside CG to deliver 300 shots in 17 weeks on Young Washington",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "alongside",
+   "bot",
+   "case",
+   "deliver",
+   "deliverable",
+   "demo.",
+   "documented",
+   "generative",
+   "lab",
+   "pressure",
+   "real",
+   "schedule",
+   "shots",
+   "under"
+  ],
+  "at": "2026-12-03T19:16:56.069668+00:00"
+ },
+ "60c4674200": {
+  "headline": "Black Forest Labs releases FLUX 3.1 Image",
+  "sources": [
+   "Black Forest Labs"
+  ],
+  "channel": "r",
+  "terms": [
+   "actionable",
+   "black",
+   "details",
+   "flux",
+   "forest",
+   "image",
+   "labs",
+   "licence",
+   "local-inference",
+   "once",
+   "surface",
+   "tracking",
+   "worth",
+   "yet."
+  ],
+  "at": "2026-12-03T19:16:56.069716+00:00"
+ },
+ "ab277d4cc6": {
+  "headline": "Chaos ships V-Ray 7.5 for Blender with added feature parity",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "any",
+   "blender",
+   "chaos",
+   "dcc",
+   "direct",
+   "feature",
+   "houdini",
+   "mixed",
+   "parity",
+   "pipelines.",
+   "relevant",
+   "renderer",
+   "running",
+   "studio"
+  ],
+  "at": "2026-12-03T19:16:56.069732+00:00"
+ },
+ "abda287d3c": {
+  "headline": "GPU water solver HydroFX 2.0 released for Houdini",
+  "sources": [
+   "80 Level"
+  ],
+  "channel": "r",
+  "terms": [
+   "direct",
+   "even",
+   "gpu",
+   "houdini",
+   "hydrofx",
+   "plugin",
+   "reporting.",
+   "solver",
+   "thin",
+   "water",
+   "worth"
+  ],
+  "at": "2026-12-03T19:16:56.069743+00:00"
  }
 }

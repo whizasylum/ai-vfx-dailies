@@ -1,0 +1,75 @@
+{
+  "verdict": "A quiet day for pipeline-relevant news: one real studio-adoption story and a handful of incremental tool releases, buried under a heavy load of arXiv research noise with no production path.",
+  "stories": [
+    {
+      "headline": "BOT VFX used generative AI alongside CG to deliver 300 shots in 17 weeks on Young Washington",
+      "body": "VFX supervisor Caine Dickinson's team combined AI-generated elements with traditional CG, including an icy river sequence produced almost entirely by AI, to hit a compressed 17-week schedule for the George Washington origin story. AWN's report covers the production pipeline choices but gives limited technical detail on which models or integration points were used.",
+      "why": "A documented case of AI tools used on real deliverable shots under schedule pressure, not a lab demo.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/bot-vfx-pairs-generative-ai-cg-young-washington",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1081957-ywashington1-1280.jpg?itok=vgaYtkps"
+    },
+    {
+      "headline": "Black Forest Labs releases FLUX 3.1 Image",
+      "body": "Black Forest Labs announced FLUX 3.1 Image, claimed as the fastest frontier image model available. The announcement is vendor marketing copy with no technical specification, licence terms, weight availability, or benchmark detail provided in the source material.",
+      "why": "Worth tracking once licence and local-inference details surface, not actionable yet.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai/blog/flux-3-1",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://bfl.ai/_next/image?url=%2Fblog%2Fflux-3-1%2Fhero-collage.webp&w=3840&q=75"
+    },
+    {
+      "headline": "Chaos ships V-Ray 7.5 for Blender with added feature parity",
+      "body": "Chaos released V-Ray 7.5 for Blender, adding support for a major feature that was missing from the initial Blender release, alongside compatibility with a key Blender 5.3 capability. The source gives no further specifics on which feature or pricing changes.",
+      "why": "Direct DCC renderer update relevant to any studio running mixed Blender/Houdini pipelines.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/chaos-releases-v-ray-7-5-for-blender",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "GPU water solver HydroFX 2.0 released for Houdini",
+      "body": "HydroFX 2.0, a GPU-powered water simulation solver for Houdini, is now available. The source item is a short notice with no pricing, licensing, or performance benchmark detail included.",
+      "why": "A direct Houdini plugin release is worth a look even with thin reporting.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "80 Level",
+          "url": "https://80.lv/articles/this-gpu-powered-water-solver-comes-to-houdini",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://cdn.80.lv/api/upload/post/42480/images/6b11981b63178/cover_800x800.jpg"
+    }
+  ],
+  "usage": {
+    "input_tokens": 16225,
+    "output_tokens": 881
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

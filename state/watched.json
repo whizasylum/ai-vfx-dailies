@@ -9062,10 +9062,82 @@
    "duration_s": 60,
    "published": false,
    "reason_if_low": "under 90s (60s)"
+  },
+  "933vEV9lZ-k": {
+   "title": "Vellum 201 - Ep.12",
+   "channel": "Entagma",
+   "url": "https://www.youtube.com/shorts/933vEV9lZ-k",
+   "at": "2026-12-03T19:16:53.911576+00:00",
+   "duration_s": 18,
+   "published": false,
+   "reason_if_low": "under 90s (18s)"
+  },
+  "ivNnxsyuDqM": {
+   "title": "I Gave Claude, GPT, Gemini & Muse One Fortnite Map Brief",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/ivNnxsyuDqM",
+   "at": "2026-12-03T19:16:53.987265+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "ki9aQktAeN0": {
+   "title": "Claude Opus 5.5 Made a Fortnite Clone I Could Actually Play",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/ki9aQktAeN0",
+   "at": "2026-12-03T19:16:54.073603+00:00",
+   "duration_s": 39,
+   "published": false,
+   "reason_if_low": "under 90s (39s)"
+  },
+  "WQHxWaUNAaw": {
+   "title": "Gemini 4 Argon Beat Claude in My Blender Prop Test",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/WQHxWaUNAaw",
+   "at": "2026-12-03T19:16:54.172480+00:00",
+   "duration_s": 41,
+   "published": false,
+   "reason_if_low": "under 90s (41s)"
+  },
+  "NziThE4eyoM": {
+   "title": "I Challenged 4 AIs to Rebuild Fortnite in Unity",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/NziThE4eyoM",
+   "at": "2026-12-03T19:16:54.297076+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "YE56T8euCT8": {
+   "title": "Turn Your Photos Into a Cartoon Gift | Higgsfield Isekai",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/YE56T8euCT8",
+   "at": "2026-12-03T19:16:54.578631+00:00",
+   "duration_s": 79,
+   "published": false,
+   "reason_if_low": "under 90s (79s)"
+  },
+  "ztBbNegUQfk": {
+   "title": "166 Edits to One Image | Introducing Ideogram 4.6",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/ztBbNegUQfk",
+   "at": "2026-12-03T19:16:54.663986+00:00",
+   "duration_s": 23,
+   "published": false,
+   "reason_if_low": "under 90s (23s)"
+  },
+  "sVwLiuWg0Jg": {
+   "title": "Seed Audio 1.5 | AI Sound for Your Videos",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/sVwLiuWg0Jg",
+   "at": "2026-12-03T19:16:54.753125+00:00",
+   "duration_s": 53,
+   "published": false,
+   "reason_if_low": "under 90s (53s)"
   }
  },
  "quota": {
-  "date": "2026-12-02",
-  "minutes": 37.5
+  "date": "2026-12-03",
+  "minutes": 69.28333333333333
  }
 }
