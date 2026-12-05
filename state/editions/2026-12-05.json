@@ -1,0 +1,71 @@
+{
+  "verdict": "A thin day: mostly arXiv research chatter and VFX breakdown PR, with one genuine pipeline-relevant tool release (a MiniMax-H3 style-transfer LoRA) and nothing else that should change what the reader does this week.",
+  "stories": [
+    {
+      "headline": "MiniMax-H3 gets a style-transfer LoRA with ComfyUI tags",
+      "body": "Ashmotv released a style-transfer LoRA built on MiniMax-H3, supporting image-to-video and video-to-video, tagged for ComfyUI and ref2va workflows. It has notable uptake already (280 likes, nearly 13k downloads) but licence is listed only as 'other', so usability on client work needs checking before adoption. No official vendor documentation accompanies it.",
+      "why": "A deployable ComfyUI-tagged LoRA for a current open video model is worth testing, pending licence clarity.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Digital Domain and Outpost VFX publish breakdowns for Disclosure Day and The Uprising",
+      "body": "Digital Domain detailed creature and animal effects work for Spielberg's Disclosure Day, and Outpost VFX published a breakdown of recreating 14th-century London for Paul Greengrass's The Uprising, including crowd multiplication of 50 actors into thousands and large-scale CG environment builds. Both are standard studio-sourced VFX breakdowns with some technical detail on crowd and environment pipelines.",
+      "why": "Useful context on current large-scale crowd and environment techniques at major facilities.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Art of VFX",
+          "url": "https://www.artofvfx.com/disclosure-day-digital-domain-reveals-the-visual-effects-behind-the-aliens-and-animals",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Art of VFX",
+          "url": "https://www.artofvfx.com/the-uprising-how-outpost-vfx-recreated-14th-century-england",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Project Hail Mary's Rocky combined on-set puppetry with CG",
+      "body": "Befores & Afters magazine issues 72 and 73 detail how Rocky, the alien character in Project Hail Mary, was realized through a combination of on-set puppetry and CG work. The pieces are magazine excerpts describing creature performance and production decisions rather than new tool releases.",
+      "why": "Relevant creature-pipeline case study for anyone tracking puppetry-to-CG workflows.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "befores & afters",
+          "url": "https://beforesandafters.com/2026/12/05/words-of-great-encouragement-realizing-rocky-for-project-hail-mary",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "befores & afters",
+          "url": "https://beforesandafters.com/2026/12/04/like-a-big-science-experiment",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 15399,
+    "output_tokens": 833
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

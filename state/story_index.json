@@ -1,151 +1,4 @@
 {
- "5f556c0c5e": {
-  "headline": "Hexagon launches Mantis, a camera-mounted on-set 3D capture system for VFX",
-  "sources": [
-   "befores & afters",
-   "postPerspective"
-  ],
-  "channel": "b",
-  "terms": [
-   "augment",
-   "camera-mounted",
-   "capture",
-   "could",
-   "handoff",
-   "hexagon",
-   "lidar",
-   "mantis",
-   "on-set",
-   "passes",
-   "photogrammetry",
-   "replace",
-   "speed",
-   "system"
-  ],
-  "at": "2026-11-12T23:09:30.157045+00:00"
- },
- "7905c59c29": {
-  "headline": "Adobe adds AI agents to After Effects and Premiere, launches Disney partnership",
-  "sources": [
-   "Animation World Network",
-   "Animation World Network",
-   "postPerspective"
-  ],
-  "channel": "b",
-  "terms": [
-   "adobe",
-   "after",
-   "agentic",
-   "agents",
-   "already",
-   "cloud",
-   "creative",
-   "disney",
-   "editing",
-   "effects",
-   "heading",
-   "licenses.",
-   "likely",
-   "partnership"
-  ],
-  "at": "2026-11-12T23:09:30.157076+00:00"
- },
- "e92dda1142": {
-  "headline": "Avid pairs Google Gemini and Veo with Media Composer via Ready to Play",
-  "sources": [
-   "postPerspective"
-  ],
-  "channel": "r",
-  "terms": [
-   "already",
-   "avid",
-   "composer",
-   "delivery",
-   "directly",
-   "editors",
-   "gemini",
-   "generative",
-   "google",
-   "inside",
-   "media",
-   "nle",
-   "pairs",
-   "pipelines."
-  ],
-  "at": "2026-11-12T23:09:30.157089+00:00"
- },
- "667d06285d": {
-  "headline": "Framestore details creature and environment VFX for 'Heart of the Beast'",
-  "sources": [
-   "Art of VFX"
-  ],
-  "channel": "b",
-  "terms": [
-   "animal",
-   "animation",
-   "beast",
-   "creature",
-   "decisions",
-   "details",
-   "environment",
-   "framestore",
-   "heart",
-   "photorealistic",
-   "pipeline",
-   "reference",
-   "useful",
-   "vfx"
-  ],
-  "at": "2026-11-13T23:11:33.719628+00:00"
- },
- "78f3919215": {
-  "headline": "Weta FX explains rig and animation workaround for 'Resident Evil' creature shots",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "animation",
-   "applicable",
-   "composite-creature",
-   "concrete",
-   "creature",
-   "evil",
-   "explains",
-   "multi-limb",
-   "resident",
-   "rig",
-   "rigging",
-   "setups.",
-   "shots",
-   "weta"
-  ],
-  "at": "2026-11-13T23:11:33.719656+00:00"
- },
- "f18078d3d5": {
-  "headline": "Digital Domain's previs/postvis team on 'Spider-Man: Brand New Day'",
-  "sources": [
-   "Art of VFX"
-  ],
-  "channel": "b",
-  "terms": [
-   "brand",
-   "commitments",
-   "current",
-   "day",
-   "digital",
-   "domain",
-   "facility.",
-   "major",
-   "postvis",
-   "previs",
-   "scale",
-   "shows",
-   "spider-man",
-   "substance"
-  ],
-  "at": "2026-11-13T23:11:33.719671+00:00"
- },
  "6cb0290473": {
   "headline": "Manchester Animation Festival bans generative AI entries starting 2027",
   "sources": [
@@ -1043,5 +896,79 @@
    "worth"
   ],
   "at": "2026-12-03T19:16:56.069743+00:00"
+ },
+ "095d715681": {
+  "headline": "MiniMax-H3 gets a style-transfer LoRA with ComfyUI tags",
+  "sources": [
+   "HF image-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "clarity.",
+   "comfyui",
+   "comfyui-tagged",
+   "current",
+   "deployable",
+   "licence",
+   "lora",
+   "minimax-h3",
+   "open",
+   "pending",
+   "style-transfer",
+   "tags",
+   "testing",
+   "video"
+  ],
+  "at": "2026-12-05T00:34:17.580448+00:00"
+ },
+ "40576cfcd2": {
+  "headline": "Digital Domain and Outpost VFX publish breakdowns for Disclosure Day and The Uprising",
+  "sources": [
+   "Art of VFX",
+   "Art of VFX"
+  ],
+  "channel": "b",
+  "terms": [
+   "breakdowns",
+   "context",
+   "crowd",
+   "current",
+   "day",
+   "digital",
+   "disclosure",
+   "domain",
+   "environment",
+   "facilities.",
+   "large-scale",
+   "major",
+   "outpost",
+   "publish"
+  ],
+  "at": "2026-12-05T00:34:17.580478+00:00"
+ },
+ "332b3cdfc1": {
+  "headline": "Project Hail Mary's Rocky combined on-set puppetry with CG",
+  "sources": [
+   "befores & afters",
+   "befores & afters"
+  ],
+  "channel": "b",
+  "terms": [
+   "anyone",
+   "case",
+   "combined",
+   "creature-pipeline",
+   "hail",
+   "mary",
+   "on-set",
+   "project",
+   "puppetry",
+   "puppetry-to-cg",
+   "relevant",
+   "rocky",
+   "study",
+   "tracking"
+  ],
+  "at": "2026-12-05T00:34:17.580491+00:00"
  }
 }

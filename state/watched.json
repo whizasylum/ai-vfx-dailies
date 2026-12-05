@@ -9134,10 +9134,37 @@
    "duration_s": 53,
    "published": false,
    "reason_if_low": "under 90s (53s)"
+  },
+  "zt3vRvJfdQs": {
+   "title": "Gemini 4 Neon vs Claude Fable 5.2: Same Game, 14x the Cost",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/zt3vRvJfdQs",
+   "at": "2026-12-05T00:34:15.620436+00:00",
+   "duration_s": 36,
+   "published": false,
+   "reason_if_low": "under 90s (36s)"
+  },
+  "dzG2Zst1wXE": {
+   "title": "Up to 100% Cashback on Seedance 2.5 | Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/dzG2Zst1wXE",
+   "at": "2026-12-05T00:34:16.323145+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "3RQ981YNzgk": {
+   "title": "The $2M AI Film Pipeline \u2014 Free Live Workshop | Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/3RQ981YNzgk",
+   "at": "2026-12-05T00:34:16.451941+00:00",
+   "duration_s": 33,
+   "published": false,
+   "reason_if_low": "under 90s (33s)"
   }
  },
  "quota": {
-  "date": "2026-12-03",
-  "minutes": 69.28333333333333
+  "date": "2026-12-05",
+  "minutes": 63.26666666666667
  }
 }
