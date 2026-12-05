@@ -9161,10 +9161,37 @@
    "duration_s": 33,
    "published": false,
    "reason_if_low": "under 90s (33s)"
+  },
+  "a4S5m41AXNU": {
+   "title": "3D Digital Twin of the Golden Temple Built From Internet Videos",
+   "channel": "Bilawal Sidhu",
+   "url": "https://www.youtube.com/shorts/a4S5m41AXNU",
+   "at": "2026-12-05T23:46:59.218528+00:00",
+   "duration_s": 42,
+   "published": false,
+   "reason_if_low": "under 90s (42s)"
+  },
+  "5YIK3lfIG8w": {
+   "title": "New Best Open-Source 3D AI Generator is Here!",
+   "channel": "PixelArtistry",
+   "url": "https://www.youtube.com/shorts/5YIK3lfIG8w",
+   "at": "2026-12-05T23:46:59.305881+00:00",
+   "duration_s": 38,
+   "published": false,
+   "reason_if_low": "under 90s (38s)"
+  },
+  "Nboxj71MVEY": {
+   "title": "Gemini 4 Neon Built This Game for $6. Is Claude Fable 5.2 Worth It?",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/Nboxj71MVEY",
+   "at": "2026-12-05T23:46:59.613399+00:00",
+   "duration_s": 37,
+   "published": false,
+   "reason_if_low": "under 90s (37s)"
   }
  },
  "quota": {
   "date": "2026-12-05",
-  "minutes": 63.26666666666667
+  "minutes": 187.41666666666669
  }
 }

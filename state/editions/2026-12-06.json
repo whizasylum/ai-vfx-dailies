@@ -1,0 +1,11 @@
+{
+  "verdict": "A quiet day: the feed is dominated by SEO content-marketing spam (Luma AI's blog farm) and general VFX trade-press human-interest pieces, with nothing that lands in a pipeline or ships a usable model.",
+  "stories": [],
+  "notes": "All 23 items were cut. Items 5-19 are a block of near-identical SEO/marketing listicles from Luma AI's blog (comparison posts, pricing pages, brand-template guides) with no technical detail or production relevance. Items 0, 2, 3, 4, 21, 22 are general VFX/animation trade news (puppets, fastener libraries, archival photography, casting/season announcements) with no AI, pipeline, or tooling substance. Item 20 (OpenAI/Anthropic cryptography statement) is outside the reader's domain. Items 1 and 12 are pure research papers (diffusion caching, video editing acceleration) with no indication of availability, code, or integration path, failing the 'about to become a tool' bar. Nothing today matches the calibration pattern of studio adoption with technical specifics, controllable generative models shipping, or DCC/pipeline integration.",
+  "usage": {
+    "input_tokens": 5321,
+    "output_tokens": 395
+  },
+  "candidate_count": 23,
+  "editorial_stories": false
+}
