@@ -1,0 +1,10 @@
+{
+  "verdict": "A quiet day with nothing that meets the bar for this reader; all three items are thin or off-profile.",
+  "stories": [],
+  "usage": {
+    "input_tokens": 2315,
+    "output_tokens": 53
+  },
+  "candidate_count": 3,
+  "editorial_stories": false
+}

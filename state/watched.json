@@ -9188,10 +9188,28 @@
    "duration_s": 37,
    "published": false,
    "reason_if_low": "under 90s (37s)"
+  },
+  "OduE4dooKjA": {
+   "title": "Your AI Character Sheet Only Needs 3 Views | Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/OduE4dooKjA",
+   "at": "2026-12-06T23:54:31.492089+00:00",
+   "duration_s": 42,
+   "published": false,
+   "reason_if_low": "under 90s (42s)"
+  },
+  "E_66ZYxNy8I": {
+   "title": "Why Your AI Ad Keeps Changing Faces | Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/E_66ZYxNy8I",
+   "at": "2026-12-06T23:54:31.572094+00:00",
+   "duration_s": 39,
+   "published": false,
+   "reason_if_low": "under 90s (39s)"
   }
  },
  "quota": {
-  "date": "2026-12-05",
-  "minutes": 187.41666666666669
+  "date": "2026-12-06",
+  "minutes": 75.78333333333333
  }
 }
