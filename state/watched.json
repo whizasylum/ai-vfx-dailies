@@ -9206,10 +9206,46 @@
    "duration_s": 39,
    "published": false,
    "reason_if_low": "under 90s (39s)"
+  },
+  "sgwO94DFkiw": {
+   "title": "Claude Code Made Building Games in Unity Fun Again for This Pro",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/sgwO94DFkiw",
+   "at": "2026-12-08T06:00:11.892167+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "Md0QZ3NZ2fM": {
+   "title": "He Built a VR Game With Open-Source AI \u2014 And People Bought It",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/Md0QZ3NZ2fM",
+   "at": "2026-12-08T06:00:11.990527+00:00",
+   "duration_s": 35,
+   "published": false,
+   "reason_if_low": "under 90s (35s)"
+  },
+  "e4XNcHHhgvI": {
+   "title": "$500,000 in Prizes. 48 Hours. | Higgsfield Runtime Hackathon",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/e4XNcHHhgvI",
+   "at": "2026-12-08T06:00:12.898094+00:00",
+   "duration_s": 30,
+   "published": false,
+   "reason_if_low": "under 90s (30s)"
+  },
+  "Sol0jqivgWA": {
+   "title": "Stop Waiting for One Perfect AI Generation | Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/Sol0jqivgWA",
+   "at": "2026-12-08T06:00:12.985604+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
   }
  },
  "quota": {
-  "date": "2026-12-06",
-  "minutes": 75.78333333333333
+  "date": "2026-12-08",
+  "minutes": 50.16666666666667
  }
 }

@@ -1,0 +1,59 @@
+{
+  "verdict": "A thin day: mostly arXiv research chatter, trailer news, and trade-press fluff, with only a handful of items worth the reader's ten minutes.",
+  "stories": [
+    {
+      "headline": "Reallusion launches Voice Performer, an audio-to-facial-animation engine in iClone",
+      "body": "Reallusion has released Voice Performer, described as a director-level audio-to-animation tool built into iClone, positioned as an evolution of Audio2Face-style workflows. Details on licensing, pricing, and underlying model are not specified in the announcement. Worth a look if the studio already uses iClone for facial animation or previs, but treat vendor claims about quality as unverified until tested.",
+      "why": "Facial animation automation inside an existing DCC could shortcut previs and secondary-character dialogue passes.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "befores & afters",
+          "url": "https://beforesandafters.com/2026/12/08/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "AI VFX and relighting used on live-action Demon Slayer fan film",
+      "body": "An 11-minute fan film pairing practical stunt fights with AI-assisted VFX used tools to generate fire effects, while Beeble relit footage to convert daytime shots into convincing deep-night scenes. Artists from The Blue Horizon and Digikore Studios handled the VFX. No budget or tool-licensing details given, but it's a concrete example of AI relighting slotting into a traditional post pipeline.",
+      "why": "Beeble-style relighting on practical footage is a workflow directly applicable to low-budget VFX passes.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/live-action-demon-slayer-fan-film-pairs-practical-fights-ai-vfx",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1081984-demon-slayer-rengoku-vs-akaza.jpg?itok=0KzBmSUa"
+    },
+    {
+      "headline": "Nvidia updates Cosmos3 image-to-video model on Hugging Face",
+      "body": "Nvidia's Cosmos3-Super-Image2Video model was updated on Hugging Face, part of its Cosmos world-model family, with 2,460 downloads to date. License is listed as \"other\" rather than a standard permissive license, so commercial usability needs checking before studio adoption. Integrates with diffusers, vllm-omni and sglang-diffusion stacks.\n\n",
+      "why": "Open-weight image-to-video from Nvidia is worth tracking for local inference, pending license clarification.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/nvidia/Cosmos3-Super-Image2Video",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 14237,
+    "output_tokens": 826
+  },
+  "candidate_count": 59,
+  "editorial_stories": true
+}

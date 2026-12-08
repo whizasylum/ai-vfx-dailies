@@ -1,78 +1,4 @@
 {
- "6cb0290473": {
-  "headline": "Manchester Animation Festival bans generative AI entries starting 2027",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "affect",
-   "ai-assisted",
-   "animation",
-   "bans",
-   "decisions",
-   "delivery",
-   "eligibility",
-   "entries",
-   "festival",
-   "generative",
-   "like",
-   "manchester",
-   "marketing",
-   "rules"
-  ],
-  "at": "2026-11-17T01:30:21.859668+00:00"
- },
- "575ad52410": {
-  "headline": "Image Engine breaks down creature work for The Mandalorian & Grogu",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "breaks",
-   "creature",
-   "creature-shot",
-   "down",
-   "engine",
-   "grey-model-to-final",
-   "grogu",
-   "image",
-   "mandalorian",
-   "pipeline",
-   "progression",
-   "reference",
-   "show.",
-   "tentpole"
-  ],
-  "at": "2026-11-17T01:30:21.859694+00:00"
- },
- "dd7b3b530b": {
-  "headline": "Framestore and The Mill detail period-recreation VFX on three features",
-  "sources": [
-   "Animation World Network",
-   "Art of VFX",
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "current",
-   "detail",
-   "environment-recreation",
-   "facilities.",
-   "features",
-   "framestore",
-   "invisible-vfx",
-   "major",
-   "mill",
-   "period-recreation",
-   "shows",
-   "sizing",
-   "three",
-   "two"
-  ],
-  "at": "2026-11-17T01:30:21.859704+00:00"
- },
  "9b82549de0": {
   "headline": "MiniMax-H3 Turbo gets a dedicated ComfyUI LoRA node",
   "sources": [
@@ -970,5 +896,76 @@
    "tracking"
   ],
   "at": "2026-12-05T00:34:17.580491+00:00"
+ },
+ "671efd3c9b": {
+  "headline": "Reallusion launches Voice Performer, an audio-to-facial-animation engine in iClone",
+  "sources": [
+   "befores & afters"
+  ],
+  "channel": "r",
+  "terms": [
+   "animation",
+   "audio-to-facial-animation",
+   "automation",
+   "could",
+   "dcc",
+   "dialogue",
+   "engine",
+   "existing",
+   "facial",
+   "iclone",
+   "inside",
+   "passes.",
+   "performer",
+   "previs"
+  ],
+  "at": "2026-12-08T06:00:13.873649+00:00"
+ },
+ "a9185300b7": {
+  "headline": "AI VFX and relighting used on live-action Demon Slayer fan film",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "applicable",
+   "beeble-style",
+   "demon",
+   "directly",
+   "fan",
+   "film",
+   "footage",
+   "live-action",
+   "low-budget",
+   "passes.",
+   "practical",
+   "relighting",
+   "slayer",
+   "vfx"
+  ],
+  "at": "2026-12-08T06:00:13.873674+00:00"
+ },
+ "e246306113": {
+  "headline": "Nvidia updates Cosmos3 image-to-video model on Hugging Face",
+  "sources": [
+   "HF image-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "clarification.",
+   "cosmos3",
+   "face",
+   "hugging",
+   "image-to-video",
+   "inference",
+   "license",
+   "local",
+   "nvidia",
+   "open-weight",
+   "pending",
+   "tracking",
+   "worth"
+  ],
+  "at": "2026-12-08T06:00:13.873687+00:00"
  }
 }
