@@ -1,76 +1,4 @@
 {
- "9b82549de0": {
-  "headline": "MiniMax-H3 Turbo gets a dedicated ComfyUI LoRA node",
-  "sources": [
-   "HF text-to-video"
-  ],
-  "channel": "r",
-  "terms": [
-   "already-adopted",
-   "comfyui",
-   "dedicated",
-   "deployable",
-   "extends",
-   "lora",
-   "minimax-h3",
-   "node",
-   "open",
-   "option",
-   "pipelines.",
-   "speed",
-   "studio",
-   "turbo"
-  ],
-  "at": "2026-11-18T00:29:13.274846+00:00"
- },
- "5b17a4f29a": {
-  "headline": "Framestore details year-long virtual production build for Project Hail Mary",
-  "sources": [
-   "Art of VFX"
-  ],
-  "channel": "b",
-  "terms": [
-   "account",
-   "build",
-   "concrete",
-   "details",
-   "end",
-   "end.",
-   "engagement",
-   "facility",
-   "framestore",
-   "hail",
-   "major",
-   "mary",
-   "production",
-   "project"
-  ],
-  "at": "2026-11-18T00:29:13.274870+00:00"
- },
- "f97690af8f": {
-  "headline": "Proof's London studio details Coyote vs. Acme postvis workflow",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "acme",
-   "animation",
-   "coyote",
-   "data",
-   "details",
-   "gives",
-   "hybrid",
-   "live-action",
-   "london",
-   "point",
-   "postvis",
-   "proof",
-   "rare",
-   "shot"
-  ],
-  "at": "2026-11-18T00:29:13.274881+00:00"
- },
  "585d922524": {
   "headline": "ComfyUI 0.46.0 adds partner nodes for LTX and MiniMax H3",
   "sources": [
@@ -967,5 +895,101 @@
    "worth"
   ],
   "at": "2026-12-08T06:00:13.873687+00:00"
+ },
+ "e734846813": {
+  "headline": "MiniMax-H3-Remix ComfyUI workflow updated on Hugging Face",
+  "sources": [
+   "HF image-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "already-adopted",
+   "before",
+   "checking",
+   "comfyui",
+   "extends",
+   "face",
+   "hugging",
+   "licence",
+   "minimax-h3",
+   "minimax-h3-remix",
+   "need",
+   "pipeline",
+   "studio",
+   "terms"
+  ],
+  "at": "2026-12-09T03:12:14.950080+00:00"
+ },
+ "0c29cecf0c": {
+  "headline": "Pixar ships RenderMan 28 with hybrid XPU improvements",
+  "sources": [
+   "80 Level"
+  ],
+  "channel": "r",
+  "terms": [
+   "comparison",
+   "competing",
+   "direct",
+   "gains",
+   "hybrid",
+   "improvements",
+   "karma",
+   "major",
+   "pipelines.",
+   "pixar",
+   "point",
+   "renderer",
+   "rendering",
+   "renderman"
+  ],
+  "at": "2026-12-09T03:12:14.950107+00:00"
+ },
+ "4e1f9652ec": {
+  "headline": "DNEG details environment and FX breakdown for Rings of Power season 3",
+  "sources": [
+   "Art of VFX"
+  ],
+  "channel": "b",
+  "terms": [
+   "breakdown",
+   "concrete",
+   "details",
+   "dneg",
+   "environment",
+   "implied.",
+   "large-scale",
+   "power",
+   "rings",
+   "season",
+   "skimming",
+   "technique",
+   "tooling",
+   "worth"
+  ],
+  "at": "2026-12-09T03:12:14.950120+00:00"
+ },
+ "7bf242fcc2": {
+  "headline": "DeepMind-assisted short film trained custom video models on hand-painted concept art",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "art",
+   "concept",
+   "custom",
+   "custom-training",
+   "deepmind-assisted",
+   "film",
+   "hand-painted",
+   "named",
+   "released.",
+   "short",
+   "shows",
+   "studio-credible",
+   "style-matching",
+   "though"
+  ],
+  "at": "2026-12-09T03:12:14.950133+00:00"
  }
 }

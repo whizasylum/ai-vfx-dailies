@@ -1,0 +1,75 @@
+{
+  "verdict": "A quiet day: mostly arXiv research noise with little production relevance, plus scattered VFX breakdown pieces and no significant tool or model releases to act on.",
+  "stories": [
+    {
+      "headline": "MiniMax-H3-Remix ComfyUI workflow updated on Hugging Face",
+      "body": "FX-FeiHou's MiniMax-H3-Remix, a ComfyUI-packaged image-to-video workflow built on MiniMax-H3 with ref2va conditioning, was updated again on Hugging Face (41 likes). Licence is listed as 'other', not a standard permissive licence, so usage terms need checking before client work. No download count yet, so adoption is unverified. Relevant as an extension of the MiniMax-H3 ComfyUI ecosystem this reader already tracks.",
+      "why": "Extends an already-adopted MiniMax-H3 ComfyUI pipeline but licence terms need checking before studio use.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/FX-FeiHou/MiniMax-H3-Remix",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Pixar ships RenderMan 28 with hybrid XPU improvements",
+      "body": "Pixar released RenderMan 28, adding faster volume rendering, resumable renders, and support for scenes with millions of lights, following full XPU use on a Toy Story 5 sequence. This is a production renderer update directly relevant to Karma-adjacent pipelines evaluating hybrid CPU/GPU rendering at scale. Details beyond the feature list (pricing, USD/Hydra integration specifics) are not given in the source.",
+      "why": "A major competing renderer's hybrid rendering gains are a direct comparison point for Karma XPU pipelines.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "80 Level",
+          "url": "https://80.lv/articles/pixar-releases-renderman-28-brings-toy-story-5-rendering-to-more-vfx-pipelines",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://cdn.80.lv/api/upload/post/42529/images/6b1866aa7e375/cover_800x800.jpg"
+    },
+    {
+      "headline": "DNEG details environment and FX breakdown for Rings of Power season 3",
+      "body": "Art of VFX published a making-of breakdown of DNEG's work on The Lord of the Rings: The Rings of Power season 3, covering environment builds for Gundabad, Mordor and Barad-dûr plus lava simulation work. This is a studio technical breakdown rather than a tool announcement, useful for benchmarking large-scale environment and FX pipelines against current practice.",
+      "why": "Concrete large-scale environment/FX breakdown worth skimming for technique, no new tooling implied.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Art of VFX",
+          "url": "https://www.artofvfx.com/the-lord-of-the-rings-the-rings-of-power-season-3-exploring-mordor-with-dneg",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "DeepMind-assisted short film trained custom video models on hand-painted concept art",
+      "body": "AWN reports artists behind the Oscar-qualifying short 'Dear Upstairs Neighbors' worked with Google DeepMind to custom-train video generation models on handmade concept art to match a specific painterly look. Details are limited to a behind-the-scenes video; no model name, architecture, or availability is given, so this cannot yet be evaluated as a reusable pipeline technique.\n\n",
+      "why": "Shows a studio-credible custom-training workflow for style-matching, though no tool is named or released.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/how-artists-and-google-deepmind-made-dear-upstairs-neighbors",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1081995-dear-upstairs-neighborsstill-1ada-working-1280.jpg?itok=LMizMzBJ"
+    }
+  ],
+  "usage": {
+    "input_tokens": 18577,
+    "output_tokens": 1127
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

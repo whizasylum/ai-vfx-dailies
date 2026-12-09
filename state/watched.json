@@ -9242,10 +9242,55 @@
    "duration_s": 34,
    "published": false,
    "reason_if_low": "under 90s (34s)"
+  },
+  "6BkqzlTgYHI": {
+   "title": "This New Open-Source 3D AI Generator is Insane! (Free&Local)",
+   "channel": "PixelArtistry",
+   "url": "https://www.youtube.com/shorts/6BkqzlTgYHI",
+   "at": "2026-12-09T03:12:13.433959+00:00",
+   "duration_s": 59,
+   "published": false,
+   "reason_if_low": "under 90s (59s)"
+  },
+  "spulHMJkSpk": {
+   "title": "Diablo Meets Soul Knight - Built With Claude and Free Art Packs",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/spulHMJkSpk",
+   "at": "2026-12-09T03:12:13.525929+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "ovKD8Gp8CCY": {
+   "title": "Can a $15 Gemini 4 Neon Survival Game Match My $200 Claude Fable 5.2 Game?",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/ovKD8Gp8CCY",
+   "at": "2026-12-09T03:12:13.612278+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "GIBAkdCIUIU": {
+   "title": "Fix Your AI Photo Before You Animate It | Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/GIBAkdCIUIU",
+   "at": "2026-12-09T03:12:13.879867+00:00",
+   "duration_s": 36,
+   "published": false,
+   "reason_if_low": "under 90s (36s)"
+  },
+  "hllED852jPc": {
+   "title": "A Perfume Campaign From Just 2 Photos | Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/hllED852jPc",
+   "at": "2026-12-09T03:12:13.966772+00:00",
+   "duration_s": 39,
+   "published": false,
+   "reason_if_low": "under 90s (39s)"
   }
  },
  "quota": {
-  "date": "2026-12-08",
-  "minutes": 50.16666666666667
+  "date": "2026-12-09",
+  "minutes": 42.18333333333334
  }
 }
