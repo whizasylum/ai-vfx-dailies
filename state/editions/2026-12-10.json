@@ -1,0 +1,65 @@
+{
+  "verdict": "A quiet day dominated by arXiv research churn; the two real stories are a new reference-to-video model release and RenderMan's XPU push into production, with the rest being studio-profile fluff or papers too early for a pipeline.",
+  "stories": [
+    {
+      "headline": "Black Forest Labs releases FLUX 3.1 Video, a reference-to-video model",
+      "body": "Black Forest Labs announced FLUX 3.1 Video, which it claims is the top-ranked and fastest model for reference-to-video generation. Vendor blog post only, no independent benchmarks, licence terms, VRAM requirements, or availability details confirmed yet beyond the announcement. Worth watching for ComfyUI or API access once technical specifics and usage rights are published.",
+      "why": "Reference-to-video control is directly relevant to shot restyle and previs workflows if licence terms allow client work.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai/blog/flux-3-1-video",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://bfl.ai/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F2gpum2i6%2Fproduction%2Fe1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp&w=3840&q=75"
+    },
+    {
+      "headline": "ComfyUI v0.48.0 adds sparse attention, PAN2 text-to-video, and partner node updates",
+      "body": "ComfyUI's latest release adds a Model Sparse Attention node working on both Nvidia and AMD, a faster PAN2 text-to-video model (Apache-2.0, available on Hugging Face), Ideogram 4.6 support, Direct3D-V3, and new partner nodes for Viggle and Bria. Frontend node graph UX also improved. PAN2 itself has over 61,000 downloads already.\n",
+      "why": "Direct, deployable updates to a tool studios already run in production pipelines.",
+      "channel": "r",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "ComfyUI",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "HF text-to-video",
+          "url": "https://huggingface.co/Comfy-Org/PAN2",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Pixar recommends RenderMan 28's XPU renderer for all new productions",
+      "body": "Pixar rendered an entire Toy Story 5 sequence with RenderMan's hybrid CPU-GPU XPU renderer and now recommends the released version 28 for all new productions. ILM is reportedly among studios adopting it. This marks XPU's shift from experimental to default render path at a major studio, with implications for hardware and shader compatibility planning elsewhere.",
+      "why": "A hybrid CPU-GPU renderer going production-default changes hardware and shader planning for Karma-adjacent pipelines.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/pixars-renderman-28-pushes-xpu-toward-production-vfx",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082015-t540102vcssel16548tif-0-1280.jpg?itok=KcNoMo-u"
+    }
+  ],
+  "usage": {
+    "input_tokens": 18355,
+    "output_tokens": 866
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

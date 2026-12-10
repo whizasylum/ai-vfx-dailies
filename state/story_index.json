@@ -1,122 +1,4 @@
 {
- "585d922524": {
-  "headline": "ComfyUI 0.46.0 adds partner nodes for LTX and MiniMax H3",
-  "sources": [
-   "ComfyUI"
-  ],
-  "channel": "r",
-  "terms": [
-   "comfyui",
-   "drop",
-   "existing",
-   "ltx",
-   "minimax",
-   "nodes",
-   "partner",
-   "pipeline",
-   "production-ready",
-   "studio",
-   "today."
-  ],
-  "at": "2026-11-18T23:53:14.798849+00:00"
- },
- "63dcf4d33d": {
-  "headline": "Autodesk adds agentic AI assistant and MCP servers to Maya and 3ds Max",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "r",
-  "terms": [
-   "access",
-   "agent",
-   "agentic",
-   "assistant",
-   "autodesk",
-   "automation",
-   "inside",
-   "max",
-   "max.",
-   "maya",
-   "mcp",
-   "servers",
-   "task",
-   "third-party"
-  ],
-  "at": "2026-11-18T23:53:14.798882+00:00"
- },
- "6f06a2856d": {
-  "headline": "Apple releases FastFrames-L text-to-video model, built on Wan 2.1",
-  "sources": [
-   "HF text-to-video",
-   "arXiv cs.CV (generative video)"
-  ],
-  "channel": "r",
-  "terms": [
-   "apple",
-   "built",
-   "commercial",
-   "fast",
-   "fastframes-l",
-   "latency-sensitive",
-   "licence",
-   "named",
-   "pipelines",
-   "restricts",
-   "shipping",
-   "text-to-video",
-   "tracking",
-   "use."
-  ],
-  "at": "2026-11-18T23:53:14.798907+00:00"
- },
- "cbebcb0e4f": {
-  "headline": "Envato survey: most creatives use AI on client work without disclosure, few have policies",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "address",
-   "client",
-   "contractual",
-   "creatives",
-   "deliverables",
-   "disclosure",
-   "envato",
-   "exposure",
-   "few",
-   "legal",
-   "most",
-   "now.",
-   "policies",
-   "should"
-  ],
-  "at": "2026-11-18T23:53:14.798927+00:00"
- },
- "5b64aa9331": {
-  "headline": "DNEG building stereo 3D conversions for Meta's cinema-grade VR glasses",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "building",
-   "cinema-grade",
-   "committing",
-   "conversion",
-   "conversions",
-   "delivery",
-   "dneg",
-   "facility",
-   "format",
-   "glasses",
-   "heading.",
-   "major",
-   "meta",
-   "pipeline"
-  ],
-  "at": "2026-11-18T23:53:14.798945+00:00"
- },
  "766bf14138": {
   "headline": "Autodesk ships Maya and 3ds Max 2027.3 with MCP servers and Arnold viewport updates",
   "sources": [
@@ -991,5 +873,78 @@
    "though"
   ],
   "at": "2026-12-09T03:12:14.950133+00:00"
+ },
+ "5a09dc82b6": {
+  "headline": "Black Forest Labs releases FLUX 3.1 Video, a reference-to-video model",
+  "sources": [
+   "Black Forest Labs"
+  ],
+  "channel": "r",
+  "terms": [
+   "allow",
+   "black",
+   "client",
+   "control",
+   "directly",
+   "flux",
+   "forest",
+   "labs",
+   "licence",
+   "previs",
+   "reference-to-video",
+   "relevant",
+   "restyle",
+   "shot"
+  ],
+  "at": "2026-12-10T07:21:24.767857+00:00"
+ },
+ "f90443991f": {
+  "headline": "ComfyUI v0.48.0 adds sparse attention, PAN2 text-to-video, and partner node updates",
+  "sources": [
+   "ComfyUI",
+   "HF text-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "already",
+   "attention",
+   "comfyui",
+   "deployable",
+   "direct",
+   "node",
+   "pan2",
+   "partner",
+   "pipelines.",
+   "production",
+   "run",
+   "sparse",
+   "studios",
+   "text-to-video"
+  ],
+  "at": "2026-12-10T07:21:24.767888+00:00"
+ },
+ "a5b190a378": {
+  "headline": "Pixar recommends RenderMan 28's XPU renderer for all new productions",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "changes",
+   "cpu-gpu",
+   "going",
+   "hardware",
+   "hybrid",
+   "karma-adjacent",
+   "pipelines.",
+   "pixar",
+   "planning",
+   "production-default",
+   "productions",
+   "recommends",
+   "renderer",
+   "renderman"
+  ],
+  "at": "2026-12-10T07:21:24.767897+00:00"
  }
 }
