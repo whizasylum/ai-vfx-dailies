@@ -1,82 +1,4 @@
 {
- "766bf14138": {
-  "headline": "Autodesk ships Maya and 3ds Max 2027.3 with MCP servers and Arnold viewport updates",
-  "sources": [
-   "CG Channel",
-   "CG Channel",
-   "postPerspective"
-  ],
-  "channel": "r",
-  "terms": [
-   "agents",
-   "arnold",
-   "autodesk",
-   "directly",
-   "external",
-   "graphs",
-   "max",
-   "maya",
-   "mcp",
-   "means",
-   "now.",
-   "scene",
-   "servers",
-   "studios"
-  ],
-  "at": "2026-11-20T00:14:28.077359+00:00"
- },
- "19678e4a42": {
-  "headline": "FLUX.2-klein-9B quietly becomes the most-downloaded Black Forest Labs model on Hugging Face",
-  "sources": [
-   "HF Black Forest Labs",
-   "HF Black Forest Labs",
-   "HF Black Forest Labs",
-   "HF Black Forest Labs"
-  ],
-  "channel": "r",
-  "terms": [
-   "becomes",
-   "black",
-   "building",
-   "comfyui",
-   "face",
-   "flux",
-   "flux.2-klein-9b",
-   "forest",
-   "hugging",
-   "image-editing",
-   "knowing",
-   "labs",
-   "most-downloaded",
-   "pipeline"
-  ],
-  "at": "2026-11-20T00:14:28.077381+00:00"
- },
- "da6c6ed98e": {
-  "headline": "Digital Domain and EDI publish VFX breakdowns for Spielberg's Disclosure Day and creature feature Ferine",
-  "sources": [
-   "Art of VFX",
-   "Art of VFX"
-  ],
-  "channel": "b",
-  "terms": [
-   "breakdowns",
-   "context",
-   "creature",
-   "day",
-   "decisions.",
-   "digital",
-   "disclosed",
-   "disclosure",
-   "domain",
-   "edi",
-   "feature",
-   "ferine",
-   "only",
-   "pipeline"
-  ],
-  "at": "2026-11-20T00:14:28.077392+00:00"
- },
  "1ca38f78dd": {
   "headline": "Academy Software Foundation names Andrew Pearce as new Executive Director",
   "sources": [
@@ -946,5 +868,78 @@
    "renderman"
   ],
   "at": "2026-12-10T07:21:24.767897+00:00"
+ },
+ "e353055518": {
+  "headline": "Maxon ships Redshift 2027.1 with new Boolean Clipper and Fur updates",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "already",
+   "boolean",
+   "cinema",
+   "clipper",
+   "direct",
+   "fur",
+   "houdini",
+   "many",
+   "maxon",
+   "pipelines.",
+   "redshift",
+   "renderer",
+   "run",
+   "studios"
+  ],
+  "at": "2026-12-11T08:50:50.527821+00:00"
+ },
+ "75ed641f9f": {
+  "headline": "Black Forest Labs acquires robotics company mimic robotics",
+  "sources": [
+   "Black Forest Labs"
+  ],
+  "channel": "b",
+  "terms": [
+   "acquires",
+   "acting",
+   "bfl",
+   "black",
+   "company",
+   "direction",
+   "forest",
+   "immediate",
+   "impact",
+   "labs",
+   "mimic",
+   "on.",
+   "pipeline",
+   "robotics"
+  ],
+  "at": "2026-12-11T08:50:50.527843+00:00"
+ },
+ "1ddb7fcca0": {
+  "headline": "RVX and DNEG publish VFX breakdowns for House of the Dragon S3 and Rings of Power S3",
+  "sources": [
+   "CG Channel",
+   "CG Channel"
+  ],
+  "channel": "b",
+  "terms": [
+   "bidding",
+   "breakdowns",
+   "disclosed.",
+   "dneg",
+   "dragon",
+   "house",
+   "power",
+   "publish",
+   "recruiting",
+   "reels",
+   "reference",
+   "rings",
+   "rvx",
+   "shot"
+  ],
+  "at": "2026-12-11T08:50:50.527854+00:00"
  }
 }

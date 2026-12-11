@@ -1,0 +1,65 @@
+{
+  "verdict": "A thin day for production-relevant news: mostly arXiv research noise, but a solid Redshift renderer update and a Black Forest Labs acquisition worth a quick look.",
+  "stories": [
+    {
+      "headline": "Maxon ships Redshift 2027.1 with new Boolean Clipper and Fur updates",
+      "body": "Maxon released Redshift 2027.1, adding a Boolean Clipper for cutaway renders along with updates to the Fur procedural and Redshift Live. This is a point release to a GPU renderer already in production pipelines, not a new engine. Details on exact workflow changes come from CG Channel's coverage; check Maxon's release notes for VRAM and compatibility specifics before updating project templates.",
+      "why": "Direct update to a renderer many studios already run in Houdini/Cinema 4D pipelines.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/maxon-releases-redshift-2027-1",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Black Forest Labs acquires robotics company mimic robotics",
+      "body": "Black Forest Labs, maker of the FLUX image models, has acquired Zurich-based robot learning startup mimic robotics, according to the company's own blog post. BFL frames this as extending its generative work into physical-world applications. No technical or product details were given about how this will affect FLUX's roadmap, licensing, or availability for VFX use.",
+      "why": "Signals BFL's direction but has no immediate pipeline impact; worth tracking, not acting on.",
+      "channel": "b",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://bfl.ai/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F2gpum2i6%2Fproduction%2Fb8a70870eacfbf7dd3c89794440631ff0f215697-1522x1014.png&w=3840&q=75"
+    },
+    {
+      "headline": "RVX and DNEG publish VFX breakdowns for House of the Dragon S3 and Rings of Power S3",
+      "body": "Two studio breakdown reels went up this week: RVX's work on House of the Dragon season 3, including environments, Aemond's facial scar, and a CG horse, and DNEG's work on Rings of Power season 3, covering large CG environments and lava simulations. Both are reel showcases rather than technical write-ups, with no pipeline or tool detail disclosed.",
+      "why": "Reference reels for shot bidding and recruiting, but no transferable technique disclosed.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/watch-rvxs-vfx-breakdown-for-season-3-of-house-of-the-dragon",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/watch-dnegs-epic-vfx-breakdown-for-the-rings-of-power-s3",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 18487,
+    "output_tokens": 811
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}
