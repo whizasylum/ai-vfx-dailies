@@ -1,53 +1,4 @@
 {
- "1ca38f78dd": {
-  "headline": "Academy Software Foundation names Andrew Pearce as new Executive Director",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "academy",
-   "andrew",
-   "aswf",
-   "backbone",
-   "director",
-   "executive",
-   "foundation",
-   "governs",
-   "houdini",
-   "materialx",
-   "names",
-   "ocio",
-   "open-source",
-   "openvdb"
-  ],
-  "at": "2026-11-20T23:40:19.815522+00:00"
- },
- "295d12a242": {
-  "headline": "CoSA VFX breaks down Backrooms Threshold Chamber, built from creator's original Blender file",
-  "sources": [
-   "CG Channel",
-   "Art of VFX"
-  ],
-  "channel": "b",
-  "terms": [
-   "backrooms",
-   "big-vfx",
-   "blender",
-   "breaks",
-   "built",
-   "chamber",
-   "cosa",
-   "creator",
-   "down",
-   "example",
-   "file",
-   "handoffs.",
-   "indie-asset-to-studio-pipeline",
-   "original"
-  ],
-  "at": "2026-11-20T23:40:19.815555+00:00"
- },
  "a6373de107": {
   "headline": "3DCoat adds CADQuader beta to convert CAD models into polygon meshes",
   "sources": [
@@ -941,5 +892,98 @@
    "shot"
   ],
   "at": "2026-12-11T08:50:50.527854+00:00"
+ },
+ "12e7cc87dd": {
+  "headline": "Maxon Winter Release ships for Autograph, Redshift, and Red Giant",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "r",
+  "terms": [
+   "autograph",
+   "direct",
+   "giant",
+   "impact",
+   "maxon",
+   "pipeline",
+   "red",
+   "redshift",
+   "studio",
+   "tools.",
+   "uses",
+   "winter"
+  ],
+  "at": "2026-12-12T09:09:46.176864+00:00"
+ },
+ "127f5655b2": {
+  "headline": "SANA-Video 2.5 released as open-weight text-to-video model",
+  "sources": [
+   "HF text-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "candidate",
+   "legal",
+   "licence",
+   "local",
+   "mean",
+   "open",
+   "open-weight",
+   "permissive",
+   "risk.",
+   "sana-video",
+   "testing",
+   "text-to-video",
+   "weights"
+  ],
+  "at": "2026-12-12T09:09:46.176895+00:00"
+ },
+ "3a5c11fe60": {
+  "headline": "Hybrid AI VFX detailed on 800-shot Netflix period drama Ranabaali",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "account",
+   "adoption",
+   "counts",
+   "detailed",
+   "drama",
+   "fluff.",
+   "hybrid",
+   "marketing",
+   "named",
+   "netflix",
+   "period",
+   "production",
+   "ranabaali",
+   "shot"
+  ],
+  "at": "2026-12-12T09:09:46.176909+00:00"
+ },
+ "ebe0599741": {
+  "headline": "Chris Nichols discusses Gaussian splatting workflow from his indie feature",
+  "sources": [
+   "fxguide"
+  ],
+  "channel": "b",
+  "terms": [
+   "account",
+   "actual",
+   "chris",
+   "demo.",
+   "discusses",
+   "feature",
+   "firsthand",
+   "gaussian",
+   "his",
+   "indie",
+   "lab",
+   "nichols",
+   "production",
+   "splatting"
+  ],
+  "at": "2026-12-12T09:09:46.176921+00:00"
  }
 }

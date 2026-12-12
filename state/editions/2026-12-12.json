@@ -1,0 +1,75 @@
+{
+  "verdict": "A quiet day: mostly trailers, game-awards roundups, and listicle-style vendor content, with a handful of genuinely useful items on splatting, a DCC release, and open-weight video models.",
+  "stories": [
+    {
+      "headline": "Maxon Winter Release ships for Autograph, Redshift, and Red Giant",
+      "body": "Maxon's Winter Release (version 2027.1) is available now. Autograph, the motion graphics and compositing app, gets public-preview Illustrator and After Effects import. Redshift adds cutaways. Red Giant gets double-sided particle sprites and faster lens flares. This is a shipped point release across three production tools rather than a tech demo.",
+      "why": "Direct pipeline impact if the studio uses Autograph, Redshift, or Red Giant tools.",
+      "channel": "r",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/maxon-winter-release-sharpens-autographs-3d-adds-redshift-cutaways",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082034-dec2026release-herobanner-1280.jpg?itok=FSYVaq2G"
+    },
+    {
+      "headline": "SANA-Video 2.5 released as open-weight text-to-video model",
+      "body": "Efficient-Large-Model published SANA-Video_2.5 on Hugging Face under an Apache-2.0 licence, supporting text-to-video and text-to-audio-video generation with a linear-attention architecture. Listed with 51 likes and essentially no download history yet, so community validation is minimal. Permissive licence makes it worth a local test if video gen is on the roadmap, but treat capability claims as unverified until tried.",
+      "why": "Permissive licence and open weights mean it's a candidate for local testing at no legal risk.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "HF text-to-video",
+          "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Hybrid AI VFX detailed on 800-shot Netflix period drama Ranabaali",
+      "body": "VFX supervisor Pavankumar Balagam describes how a new Hyderabad studio delivered over 800 shots for the 1870s-set film Ranabaali, including a colonial port and burning harbor, with 15 shots built entirely with generative tools. Now streaming on Netflix. Specifics on which generative tools and how they combined with traditional VFX are in the piece.",
+      "why": "A studio adoption account with shot counts and a named production, not marketing fluff.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/pavankumar-balagam-hybrid-ai-vfx-behind-ranabaali",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082032-035rbr083170v022after-1280-1280.jpg?itok=iA7UpT4N"
+    },
+    {
+      "headline": "Chris Nichols discusses Gaussian splatting workflow from his indie feature",
+      "body": "fxguide podcast with Chris Nichols covers 3D Gaussian splatting techniques drawn from his own experience producing the independent Western feature June, July. Practitioner-level discussion of splatting in a real production context rather than a research demo, useful for anyone evaluating splat capture for previz or background plates.",
+      "why": "Firsthand account of splatting used on an actual production, not a lab demo.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "fxguide",
+          "url": "https://www.fxguide.com/fxpodcasts/chris-nichols-on-3d-gaussian-splats-and-more",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.fxguide.com/wp-content/uploads/2026/12/fxg-featured-3dgs-nichols.jpg"
+    }
+  ],
+  "usage": {
+    "input_tokens": 10020,
+    "output_tokens": 1029
+  },
+  "candidate_count": 43,
+  "editorial_stories": true
+}

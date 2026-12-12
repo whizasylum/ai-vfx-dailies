@@ -9395,10 +9395,46 @@
    "duration_s": 68,
    "published": false,
    "reason_if_low": "under 90s (68s)"
+  },
+  "sOAKblrg7Yk": {
+   "title": "Open-Source MiniMax M4 Built This 3D Scene Almost as Well as Claude Opus 5.5",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/sOAKblrg7Yk",
+   "at": "2026-12-12T09:09:44.176468+00:00",
+   "duration_s": 39,
+   "published": false,
+   "reason_if_low": "under 90s (39s)"
+  },
+  "3k7YI6-Q75I": {
+   "title": "Claude Fable 5.2 Took Twice as Long as Opus 5.5 to Build This MMORPG World",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/3k7YI6-Q75I",
+   "at": "2026-12-12T09:09:44.269673+00:00",
+   "duration_s": 33,
+   "published": false,
+   "reason_if_low": "under 90s (33s)"
+  },
+  "OcmhSfsExCg": {
+   "title": "Claude Fable 5.2 Built This Unreal Engine Game Alone - Even the Horse's Foot IK",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/OcmhSfsExCg",
+   "at": "2026-12-12T09:09:44.375022+00:00",
+   "duration_s": 38,
+   "published": false,
+   "reason_if_low": "under 90s (38s)"
+  },
+  "-NfWJ7vLReA": {
+   "title": "Nano Banana 3 Is Here | Layers, Masked Editing & SVG",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/-NfWJ7vLReA",
+   "at": "2026-12-12T09:09:44.472589+00:00",
+   "duration_s": 49,
+   "published": false,
+   "reason_if_low": "under 90s (49s)"
   }
  },
  "quota": {
-  "date": "2026-12-11",
-  "minutes": 7.833333333333333
+  "date": "2026-12-12",
+  "minutes": 31.21666666666667
  }
 }
