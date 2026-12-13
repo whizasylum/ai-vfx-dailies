@@ -1,0 +1,10 @@
+{
+  "verdict": "A quiet day with nothing relevant to a USD/Houdini pipeline; all four items fall outside the reader's remit.",
+  "stories": [],
+  "usage": {
+    "input_tokens": 2771,
+    "output_tokens": 61
+  },
+  "candidate_count": 4,
+  "editorial_stories": false
+}
