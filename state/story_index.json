@@ -961,5 +961,75 @@
    "splatting"
   ],
   "at": "2026-12-12T09:09:46.176921+00:00"
+ },
+ "fa4f7c884f": {
+  "headline": "LTX Video publishes ComfyUI workflow for extending and continuing generations",
+  "sources": [
+   "Lightricks / LTX"
+  ],
+  "channel": "a",
+  "terms": [
+   "beyond",
+   "comfyui",
+   "continuing",
+   "extending",
+   "generated",
+   "generations",
+   "gives",
+   "length",
+   "limits.",
+   "ltx",
+   "publishes",
+   "recipe",
+   "single-shot",
+   "usable"
+  ],
+  "at": "2026-12-14T07:21:33.645568+00:00"
+ },
+ "90b00035d0": {
+  "headline": "Qwen-Image-2.1 released as open image generation foundation model",
+  "sources": [
+   "Hugging Face daily papers"
+  ],
+  "channel": "r",
+  "terms": [
+   "check",
+   "foundation",
+   "generation",
+   "image",
+   "lands",
+   "licence",
+   "open",
+   "qwen-image-2.1",
+   "usable",
+   "vram",
+   "weights.",
+   "worth"
+  ],
+  "at": "2026-12-14T07:21:33.645593+00:00"
+ },
+ "d10ae6e872": {
+  "headline": "Base FX publishes VFX breakdown for Marvel series VisionQuest",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "b",
+  "terms": [
+   "base",
+   "breakdown",
+   "context",
+   "detail.",
+   "marvel",
+   "offers",
+   "publishes",
+   "scale",
+   "series",
+   "shot",
+   "studio",
+   "technical",
+   "transferable",
+   "useful"
+  ],
+  "at": "2026-12-14T07:21:33.645604+00:00"
  }
 }

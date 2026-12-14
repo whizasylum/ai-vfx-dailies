@@ -9431,10 +9431,37 @@
    "duration_s": 49,
    "published": false,
    "reason_if_low": "under 90s (49s)"
+  },
+  "SPjdqtv-wSI": {
+   "title": "My AI Agent Can Now Jam With Me. It Even Has a Killswitch Mode.",
+   "channel": "Bilawal Sidhu",
+   "url": "https://www.youtube.com/shorts/SPjdqtv-wSI",
+   "at": "2026-12-14T07:21:31.986299+00:00",
+   "duration_s": 25,
+   "published": false,
+   "reason_if_low": "under 90s (25s)"
+  },
+  "fYtEbEvQfEw": {
+   "title": "I Asked AI to Visualize My Guitar Playing. Things Escalated Quickly.",
+   "channel": "Bilawal Sidhu",
+   "url": "https://www.youtube.com/shorts/fYtEbEvQfEw",
+   "at": "2026-12-14T07:21:32.118326+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
+  },
+  "4xiTxs3_FOE": {
+   "title": "GPT-6.3 Astra Is Here - Faster Than Fable 5.2 at Half the Cost in My 3D Test",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/4xiTxs3_FOE",
+   "at": "2026-12-14T07:21:32.649349+00:00",
+   "duration_s": 29,
+   "published": false,
+   "reason_if_low": "under 90s (29s)"
   }
  },
  "quota": {
-  "date": "2026-12-12",
-  "minutes": 31.21666666666667
+  "date": "2026-12-14",
+  "minutes": 11.25
  }
 }

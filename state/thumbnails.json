@@ -247,6 +247,10 @@
     "2026-12-12": {
       "attempts": 1,
       "paused": true
+    },
+    "2026-12-14": {
+      "attempts": 1,
+      "paused": true
     }
   }
 }

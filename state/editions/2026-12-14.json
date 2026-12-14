@@ -1,0 +1,59 @@
+{
+  "verdict": "A thin day: mostly unrelated robotics/ML papers and low-signal items, with only a handful of candidates touching the reader's actual pipeline concerns.",
+  "stories": [
+    {
+      "headline": "LTX Video publishes ComfyUI workflow for extending and continuing generations",
+      "body": "Lightricks posted a blog walkthrough showing how to extend and continue LTX 2.5 video generations inside ComfyUI, covering node setup for chaining clips and maintaining continuity across extensions. This is a vendor tutorial, not a new model release, but it documents a concrete ComfyUI workflow a studio could actually adopt for longer generated shots.",
+      "why": "Gives a usable ComfyUI recipe for extending generated video beyond single-shot length limits.",
+      "channel": "a",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Lightricks / LTX",
+          "url": "https://ltx.studio/blog/extend-ltx-2-5-videos-in-comfyui",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Qwen-Image-2.1 released as open image generation foundation model",
+      "body": "Alibaba's Qwen team published Qwen-Image-2.1, described as a fast, strong, general-purpose open image generation model. The source is a Hugging Face paper listing rather than a full release announcement, so licence terms, weights availability, and VRAM requirements are not confirmed here and need checking before use.",
+      "why": "A new open image model is worth a licence and VRAM check if it lands with usable weights.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "Hugging Face daily papers",
+          "url": "https://huggingface.co/papers/2612.18943",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Base FX publishes VFX breakdown for Marvel series VisionQuest",
+      "body": "Base FX released a breakdown reel covering 684 shots from the Marvel series VisionQuest, spanning environment work on the city of Madripoor through to a severed-eyeball effects shot. CG Channel's coverage is a standard studio reel feature with no disclosed pipeline or tooling detail beyond shot count and scope.",
+      "why": "Useful context on studio scale and shot variety but offers no transferable technical detail.",
+      "channel": "b",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/watch-basefxs-varied-vfx-breakdown-for-visionquest",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 5298,
+    "output_tokens": 744
+  },
+  "candidate_count": 25,
+  "editorial_stories": true
+}
