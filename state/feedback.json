@@ -1743,6 +1743,34 @@
    "issue_ids": [
     68
    ]
+  },
+  {
+   "story_id": "90b00035d0",
+   "at": "2026-12-15T13:39:52.795703+00:00",
+   "vote": 1,
+   "headline": "Qwen-Image-2.1 released as open image generation foundation model",
+   "sources": [
+    "Hugging Face daily papers"
+   ],
+   "channel": "r",
+   "terms": [
+    "check",
+    "foundation",
+    "generation",
+    "image",
+    "lands",
+    "licence",
+    "open",
+    "qwen-image-2.1",
+    "usable",
+    "vram",
+    "weights.",
+    "worth"
+   ],
+   "via": "page",
+   "issue_ids": [
+    70
+   ]
   }
  ]
 }

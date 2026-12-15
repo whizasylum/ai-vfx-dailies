@@ -1,29 +1,4 @@
 {
- "84ee60264e": {
-  "headline": "Maxon launches Maxon Plus, an opt-in AI add-on sold separately from Cinema 4D and ZBrush subscriptions",
-  "sources": [
-   "Animation World Network",
-   "postPerspective"
-  ],
-  "channel": "r",
-  "terms": [
-   "add-on",
-   "cinema",
-   "core",
-   "dcc",
-   "features",
-   "gating",
-   "licensing",
-   "major",
-   "maxon",
-   "opt-in",
-   "plus",
-   "separately",
-   "signals",
-   "sold"
-  ],
-  "at": "2026-11-24T03:45:15.339016+00:00"
- },
  "dee5b1be14": {
   "headline": "BOT VFX used FLUX.2 Klein and Wan inside a Maya-Nuke pipeline for Young Washington",
   "sources": [
@@ -1031,5 +1006,103 @@
    "useful"
   ],
   "at": "2026-12-14T07:21:33.645604+00:00"
+ },
+ "94e0efa512": {
+  "headline": "ComfyUI 0.49.0 adds seamless-tiling nodes and wider sparse-attention GPU support",
+  "sources": [
+   "ComfyUI"
+  ],
+  "channel": "r",
+  "terms": [
+   "comfyui",
+   "deployable",
+   "direct",
+   "gains",
+   "gpu",
+   "lower-vram",
+   "nodes",
+   "pipelines",
+   "seamless-tiling",
+   "sparse-attention",
+   "speed",
+   "studio",
+   "support",
+   "texture-authoring"
+  ],
+  "at": "2026-12-15T13:42:57.024768+00:00"
+ },
+ "9f176ddd50": {
+  "headline": "Unreal Engine 5.9 adds in-editor prompt-based image, mesh and video generation",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "r",
+  "terms": [
+   "asset",
+   "baking",
+   "changes",
+   "creation",
+   "dcc",
+   "directly",
+   "editor",
+   "engine",
+   "expectations",
+   "fast.",
+   "generation",
+   "generative",
+   "image",
+   "in-editor"
+  ],
+  "at": "2026-12-15T13:42:57.024793+00:00"
+ },
+ "9792f846ad": {
+  "headline": "Lightricks ships IC-LoRA character consistency workflow for LTX-2.5 in ComfyUI",
+  "sources": [
+   "Lightricks / LTX",
+   "Lightricks / LTX",
+   "Lightricks / LTX",
+   "Lightricks / LTX",
+   "Lightricks / LTX"
+  ],
+  "channel": "a",
+  "terms": [
+   "character",
+   "comfyui",
+   "consistency",
+   "ic-lora",
+   "kind",
+   "lightricks",
+   "ltx-2.5",
+   "node",
+   "production",
+   "thing",
+   "tool.",
+   "turns",
+   "usable",
+   "workflow"
+  ],
+  "at": "2026-12-15T13:42:57.024819+00:00"
+ },
+ "e839698c40": {
+  "headline": "Adobe Substance 3D Designer 16.1 adds MaterialX support",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "adobe",
+   "affects",
+   "designer",
+   "directly.",
+   "hydra-based",
+   "interchange",
+   "look-dev",
+   "materialx",
+   "pipelines",
+   "substance",
+   "support",
+   "usd"
+  ],
+  "at": "2026-12-15T13:42:57.024826+00:00"
  }
 }

@@ -1,0 +1,99 @@
+{
+  "verdict": "A quiet day dominated by arXiv research churn and VFX breakdown puff pieces; only a handful of items have any pipeline relevance.",
+  "stories": [
+    {
+      "headline": "ComfyUI 0.49.0 adds seamless-tiling nodes and wider sparse-attention GPU support",
+      "body": "ComfyUI's new release adds Seamless Tiling nodes that work across Flux, Ideogram, Krea, Qwen Image, Z Image and MiniMax Image for generating tileable textures. Sparse attention (via the Model Sparse Attention node) now runs on GPUs as old as the RTX 20/16 series, giving a speed boost at some quality cost. Free, open source, deployable immediately in existing ComfyUI installs.",
+      "why": "Direct texture-authoring and lower-VRAM speed gains deployable in studio ComfyUI pipelines today.",
+      "channel": "r",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "ComfyUI",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Unreal Engine 5.9 adds in-editor prompt-based image, mesh and video generation",
+      "body": "Epic's experimental UE5.9 workspace lets artists generate concept art, 3D meshes and video from prompts or reference images using their own API keys, with Claude Code, Codex and Cursor also wired directly into the editor. Available now. Vendor-described feature set; no independent hands-on detail yet on which generative backends are supported or licensing terms for output use.",
+      "why": "A major DCC baking generative asset creation directly into its editor changes pipeline expectations fast.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/unreal-engine-59-puts-image-mesh-and-video-generation-editor",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082045-unreal-engine-5-9-feed-1280.jpg?itok=b4ICXco9"
+    },
+    {
+      "headline": "Lightricks ships IC-LoRA character consistency workflow for LTX-2.5 in ComfyUI",
+      "body": "Lightricks published a ComfyUI workflow using IC-LoRA inside LTX-2.5 for maintaining character consistency across video generations. Part of a cluster of LTX blog posts (speed comparisons, open vs closed model guides, API integration tutorial) published same day, mostly marketing-adjacent but this one includes a concrete, deployable workflow.",
+      "why": "A usable ComfyUI node for character consistency is the kind of thing that turns into a production tool.",
+      "channel": "a",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Lightricks / LTX",
+          "url": "https://ltx.studio/blog/how-to-use-ic-lora-in-ltx-2",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Lightricks / LTX",
+          "url": "https://ltx.studio/blog/ai-video-model-speed-comparison",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Lightricks / LTX",
+          "url": "https://ltx.studio/blog/open-source-video-generation-models-guide",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Lightricks / LTX",
+          "url": "https://ltx.studio/blog/how-to-integrate-a-video-generation-api-into-your-application",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Lightricks / LTX",
+          "url": "https://ltx.studio/blog/open-source-vs-closed-source-video-models",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Adobe Substance 3D Designer 16.1 adds MaterialX support",
+      "body": "Adobe's material-authoring tool now supports MaterialX alongside a redesigned node graph. Available as part of the standard Substance 3D release channel. Full changelog not detailed beyond MaterialX and UI updates.",
+      "why": "MaterialX support affects interchange with USD/Hydra-based look-dev pipelines directly.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-designer-16-1",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 17409,
+    "output_tokens": 1047
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

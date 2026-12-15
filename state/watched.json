@@ -9458,10 +9458,37 @@
    "duration_s": 29,
    "published": false,
    "reason_if_low": "under 90s (29s)"
+  },
+  "5W0EqWAiINs": {
+   "title": "New GPT-6.3 Astra Beat Claude Fable 5.2 in My 3D Tiger Animation Test",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/5W0EqWAiINs",
+   "at": "2026-12-15T13:42:55.499310+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
+  },
+  "olbWKSR3sB4": {
+   "title": "New GPT-6.3 Astra Made This 3D Castle Look Like a Movie Opening",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/olbWKSR3sB4",
+   "at": "2026-12-15T13:42:55.585146+00:00",
+   "duration_s": 33,
+   "published": false,
+   "reason_if_low": "under 90s (33s)"
+  },
+  "9QTPq5bIGEU": {
+   "title": "GPT-6.3 Astra Rebuilt 1930s Grand Central in 3D - 4x Cheaper Than Fable 5.2",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/9QTPq5bIGEU",
+   "at": "2026-12-15T13:42:55.933935+00:00",
+   "duration_s": 35,
+   "published": false,
+   "reason_if_low": "under 90s (35s)"
   }
  },
  "quota": {
-  "date": "2026-12-14",
-  "minutes": 11.25
+  "date": "2026-12-15",
+  "minutes": 63.08333333333333
  }
 }
