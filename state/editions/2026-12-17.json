@@ -1,0 +1,75 @@
+{
+  "verdict": "Quiet day: no major open-weight model or DCC-integration news, mostly festival listings, job roundups and thin marketing posts; a couple of genuinely useful tool and research items worth a glance.",
+  "stories": [
+    {
+      "headline": "BlendAnything separates motion from skeleton to retarget animation between dissimilar characters",
+      "body": "Researchers describe a diffusion-based system called BlendAnything that decouples motion from skeletal structure, allowing animation to be blended and retargeted across characters with very different rigs. This is a research technique, not yet a shipping tool, but the retargeting problem it addresses is a constant pain point in production animation pipelines.",
+      "why": "Automated cross-rig retargeting could cut animation rework if it reaches a usable plugin.",
+      "channel": "g",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "80 Level",
+          "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://cdn.80.lv/api/upload/post/42293/images/6afcab682845f/cover_800x800.jpg"
+    },
+    {
+      "headline": "Chaos benchmarks NVIDIA RTX Spark Arm laptop chip against RTX 5090 for V-Ray GPU and Vantage",
+      "body": "Chaos ran around 600 renders on NVIDIA's RTX Spark, a combined RTX GPU and Arm CPU chip with up to 128 GB shared memory, comparing it to a GeForce RTX 5090 Laptop GPU and a MacBook Pro. Results cover V-Ray GPU and Chaos Vantage performance specifically, giving studios real numbers on whether Arm-based unified-memory hardware is viable for render and lookdev work.",
+      "why": "Direct vendor benchmark data on whether Arm/unified-memory laptops can replace discrete-GPU workstations for rendering.",
+      "channel": "r",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Chaos",
+          "url": "https://blog.chaos.com/nvidia-rtx-spark-v-ray-gpu-vantage-test",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://blog.chaos.com/hubfs/V-Ray%20GPU%20in%20Blender.jpg"
+    },
+    {
+      "headline": "Marmoset Toolbag 5 gets free Library Drop 08 with 140+ assets",
+      "body": "Marmoset released Library Drop 08 for Toolbag 5, adding over 140 new free materials and 23 brushes for the real-time rendering and lookdev tool. Free and immediately downloadable for existing Toolbag 5 users.",
+      "why": "Free lookdev assets drop straight into existing pipelines with no licensing friction.",
+      "channel": "r",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/download-marmosets-free-materials-for-toolbag-5",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Marvelous Designer 2026.2 adds MetaHuman posing and animation import",
+      "body": "CLO Virtual Fashion's Marvelous Designer 2026.2 update lets artists import, pose and animate MetaHumans directly inside the 3D clothing design tool, among other new features. Commercial software update, available now to licensed users.",
+      "why": "Simplifies garment-to-character workflow for anyone combining MetaHuman and cloth sim pipelines.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/clo-virtual-fashion-releases-marvelous-designer-2026-2",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 9904,
+    "output_tokens": 1023
+  },
+  "candidate_count": 40,
+  "editorial_stories": true
+}

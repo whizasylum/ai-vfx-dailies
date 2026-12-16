@@ -9521,10 +9521,19 @@
    "duration_s": 56,
    "published": false,
    "reason_if_low": "under 90s (56s)"
+  },
+  "GYWHm5BYgas": {
+   "title": "Did Meshy 7.5 Just Beat Tripo 3.5 at Image to 3D?",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/GYWHm5BYgas",
+   "at": "2026-12-16T23:46:41.778748+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
   }
  },
  "quota": {
   "date": "2026-12-16",
-  "minutes": 21.383333333333333
+  "minutes": 126.03333333333333
  }
 }

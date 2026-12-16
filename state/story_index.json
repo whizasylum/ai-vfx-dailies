@@ -1152,5 +1152,99 @@
    "short"
   ],
   "at": "2026-12-16T08:23:11.854731+00:00"
+ },
+ "bce6bfd042": {
+  "headline": "BlendAnything separates motion from skeleton to retarget animation between dissimilar characters",
+  "sources": [
+   "80 Level"
+  ],
+  "channel": "g",
+  "terms": [
+   "animation",
+   "automated",
+   "between",
+   "blendanything",
+   "characters",
+   "could",
+   "cross-rig",
+   "cut",
+   "dissimilar",
+   "motion",
+   "plugin.",
+   "reaches",
+   "retarget",
+   "retargeting"
+  ],
+  "at": "2026-12-16T23:46:43.437184+00:00"
+ },
+ "6aff30ec97": {
+  "headline": "Chaos benchmarks NVIDIA RTX Spark Arm laptop chip against RTX 5090 for V-Ray GPU and Vantage",
+  "sources": [
+   "Chaos"
+  ],
+  "channel": "r",
+  "terms": [
+   "against",
+   "arm",
+   "benchmark",
+   "benchmarks",
+   "chaos",
+   "chip",
+   "data",
+   "direct",
+   "discrete-gpu",
+   "gpu",
+   "laptop",
+   "laptops",
+   "nvidia",
+   "rendering."
+  ],
+  "at": "2026-12-16T23:46:43.437214+00:00"
+ },
+ "f09f005761": {
+  "headline": "Marmoset Toolbag 5 gets free Library Drop 08 with 140+ assets",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "assets",
+   "drop",
+   "existing",
+   "free",
+   "friction.",
+   "library",
+   "licensing",
+   "lookdev",
+   "marmoset",
+   "pipelines",
+   "straight",
+   "toolbag"
+  ],
+  "at": "2026-12-16T23:46:43.437227+00:00"
+ },
+ "88862402f2": {
+  "headline": "Marvelous Designer 2026.2 adds MetaHuman posing and animation import",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "animation",
+   "anyone",
+   "cloth",
+   "combining",
+   "designer",
+   "garment-to-character",
+   "import",
+   "marvelous",
+   "metahuman",
+   "pipelines.",
+   "posing",
+   "sim",
+   "simplifies",
+   "workflow"
+  ],
+  "at": "2026-12-16T23:46:43.437239+00:00"
  }
 }
