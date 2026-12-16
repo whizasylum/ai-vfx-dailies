@@ -1,52 +1,4 @@
 {
- "dee5b1be14": {
-  "headline": "BOT VFX used FLUX.2 Klein and Wan inside a Maya-Nuke pipeline for Young Washington",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "b",
-  "terms": [
-   "bot",
-   "concrete",
-   "example",
-   "existing",
-   "flux.2",
-   "generative",
-   "inside",
-   "integrated",
-   "it.",
-   "klein",
-   "maya",
-   "maya-nuke",
-   "nuke",
-   "pipeline"
-  ],
-  "at": "2026-11-25T01:54:51.924619+00:00"
- },
- "cc52519b5c": {
-  "headline": "Black Forest Labs announces FLUX 3 Action",
-  "sources": [
-   "Black Forest Labs"
-  ],
-  "channel": "r",
-  "terms": [
-   "acting.",
-   "action",
-   "become",
-   "before",
-   "bfl",
-   "black",
-   "detail",
-   "flux",
-   "forest",
-   "historically",
-   "labs",
-   "local",
-   "needs",
-   "one"
-  ],
-  "at": "2026-11-25T01:54:51.924649+00:00"
- },
  "bb7b0e7c50": {
   "headline": "Unreal Engine 6 drops Blueprints, Epic bets on AI to port visual scripting to Verse",
   "sources": [
@@ -1029,7 +981,7 @@
    "support",
    "texture-authoring"
   ],
-  "at": "2026-12-15T13:42:57.024768+00:00"
+  "at": "2026-12-16T08:23:11.854652+00:00"
  },
  "9f176ddd50": {
   "headline": "Unreal Engine 5.9 adds in-editor prompt-based image, mesh and video generation",
@@ -1053,7 +1005,7 @@
    "image",
    "in-editor"
   ],
-  "at": "2026-12-15T13:42:57.024793+00:00"
+  "at": "2026-12-16T08:23:11.854673+00:00"
  },
  "9792f846ad": {
   "headline": "Lightricks ships IC-LoRA character consistency workflow for LTX-2.5 in ComfyUI",
@@ -1081,7 +1033,7 @@
    "usable",
    "workflow"
   ],
-  "at": "2026-12-15T13:42:57.024819+00:00"
+  "at": "2026-12-16T08:23:11.854698+00:00"
  },
  "e839698c40": {
   "headline": "Adobe Substance 3D Designer 16.1 adds MaterialX support",
@@ -1103,6 +1055,102 @@
    "support",
    "usd"
   ],
-  "at": "2026-12-15T13:42:57.024826+00:00"
+  "at": "2026-12-16T08:23:11.854704+00:00"
+ },
+ "100ee3fc06": {
+  "headline": "MiniMax-H3 gets a quantized INT4 build on Hugging Face",
+  "sources": [
+   "HF image-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "accessible",
+   "already-adopted",
+   "build",
+   "face",
+   "hardware.",
+   "hugging",
+   "int4",
+   "lower",
+   "minimax-h3",
+   "quantized",
+   "requirement",
+   "studio",
+   "video",
+   "vram"
+  ],
+  "at": "2026-12-16T08:23:11.854711+00:00"
+ },
+ "d2bfa0f047": {
+  "headline": "DNEG publishes VFX breakdown for Street Fighter",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "b",
+  "terms": [
+   "bar",
+   "benchmark",
+   "breakdown",
+   "commercial",
+   "current",
+   "dneg",
+   "fighter",
+   "pipeline",
+   "publishes",
+   "quality",
+   "street",
+   "takeaway.",
+   "vfx",
+   "watch"
+  ],
+  "at": "2026-12-16T08:23:11.854717+00:00"
+ },
+ "97c8094fdd": {
+  "headline": "PhantomFX details full-CG MiG-21 and day-for-night work on Netflix's Operation Safed Sagar",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "aerial",
+   "breakdown",
+   "comp",
+   "day-for-night",
+   "details",
+   "full-cg",
+   "mig-21",
+   "netflix",
+   "operation",
+   "phantomfx",
+   "reference.",
+   "safed",
+   "sagar",
+   "scale"
+  ],
+  "at": "2026-12-16T08:23:11.854724+00:00"
+ },
+ "f745208e6c": {
+  "headline": "Untold Studios builds full CG reindeer for Disney Christmas short",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "bar",
+   "builds",
+   "christmas",
+   "commercial",
+   "creature",
+   "current",
+   "depth.",
+   "disney",
+   "full",
+   "integration",
+   "limited",
+   "photoreal",
+   "reindeer",
+   "short"
+  ],
+  "at": "2026-12-16T08:23:11.854731+00:00"
  }
 }

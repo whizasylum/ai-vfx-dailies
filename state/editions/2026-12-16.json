@@ -1,5 +1,5 @@
 {
-  "verdict": "A quiet day dominated by arXiv research churn and VFX breakdown puff pieces; only a handful of items have any pipeline relevance.",
+  "verdict": "8 stories collected across today's updates.",
   "stories": [
     {
       "headline": "ComfyUI 0.49.0 adds seamless-tiling nodes and wider sparse-attention GPU support",
@@ -88,12 +88,76 @@
         }
       ],
       "image": null
+    },
+    {
+      "headline": "MiniMax-H3 gets a quantized INT4 build on Hugging Face",
+      "body": "sfumato-ai published MiniMax-H3-INT4, a quantized version of MiniMaxAI's MiniMax-H3 image-to-video model, using GPTQ/SVDQuant-style INT4/W4A8 compression. It has already logged over 1.6 million downloads. Licence is listed only as \"other,\" so check terms before client use. This follows the ComfyUI workflows and LoRA speed/detail sliders already built around MiniMax-H3, lowering the VRAM bar for running it locally.",
+      "why": "Lower VRAM requirement makes an already-adopted video model more accessible on studio hardware.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "DNEG publishes VFX breakdown for Street Fighter",
+      "body": "DNEG released a breakdown video of its combat effects work for the new Street Fighter film, covering energy-emitting and physics-defying effects shots. Breakdown-only coverage, no stated tool or pipeline detail beyond the studio's own reel. Useful as a reference for current big-studio creature/energy FX bar but offers no new technique information.",
+      "why": "Benchmark for current commercial VFX quality bar, worth a watch, no pipeline takeaway.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/check-out-dnegs-ass-kicking-vfx-breakdown-for-street-fighter",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "PhantomFX details full-CG MiG-21 and day-for-night work on Netflix's Operation Safed Sagar",
+      "body": "PhantomFX breaks down its VFX for the Netflix series recreating the 1999 Kargil War, covering roughly 650 shots with full-CG MiG-21 aircraft, Himalayan cloud beds, and day-for-night compositing. Vendor-supplied breakdown with specific shot count and techniques named, giving concrete production detail rather than marketing copy.",
+      "why": "Specific technique breakdown on aerial CG and day-for-night comp at scale, useful reference.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/phantomfx-breaks-down-its-vfx-netflixs-operation-safed-sagar",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082057-2-1280.jpg?itok=qBJY5A05"
+    },
+    {
+      "headline": "Untold Studios builds full CG reindeer for Disney Christmas short",
+      "body": "Untold Studios detailed its work on Disney's 'The Invisible Horse,' a Christmas short with over 100 shots built around a full CG reindeer, including bitten grass, footprints, and millions of modelled snowflakes. Third consecutive year the studio has delivered a holiday spot for Disney and adam&eve/TBWA. Technical specifics are limited to shot count and asset description.",
+      "why": "Shows current bar for photoreal CG creature integration in commercial work, limited technical depth.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/untold-studios-shares-disneys-invisible-horse-vfx",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082061-image1-1280.jpg?itok=7f4LsFv2"
     }
   ],
   "usage": {
-    "input_tokens": 17409,
-    "output_tokens": 1047
+    "input_tokens": 15354,
+    "output_tokens": 1090
   },
-  "candidate_count": 60,
+  "candidate_count": 120,
   "editorial_stories": true
 }

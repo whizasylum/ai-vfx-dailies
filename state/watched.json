@@ -9485,10 +9485,46 @@
    "duration_s": 35,
    "published": false,
    "reason_if_low": "under 90s (35s)"
+  },
+  "yrRSksgR2LE": {
+   "title": "Turns out AGI stands for Artificial Guitar Intelligence (Astra 6.3 + Suno + 4D Gaussian Splatting)",
+   "channel": "Bilawal Sidhu",
+   "url": "https://www.youtube.com/shorts/yrRSksgR2LE",
+   "at": "2026-12-16T08:23:11.282661+00:00",
+   "duration_s": 21,
+   "published": false,
+   "reason_if_low": "under 90s (21s)"
+  },
+  "0Yw7HiNDqGE": {
+   "title": "MiniMax M4 Matched Claude Opus 5.5 on the First Prompt - 6x Cheaper",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/0Yw7HiNDqGE",
+   "at": "2026-12-16T08:23:11.417623+00:00",
+   "duration_s": 39,
+   "published": false,
+   "reason_if_low": "under 90s (39s)"
+  },
+  "dPnFHdcoKQc": {
+   "title": "MiniMax M4 vs Claude Opus 5.5 - Which Platformer Feels Better?",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/dPnFHdcoKQc",
+   "at": "2026-12-16T08:23:11.710582+00:00",
+   "duration_s": 40,
+   "published": false,
+   "reason_if_low": "under 90s (40s)"
+  },
+  "pIOWIMgs_tM": {
+   "title": "Introducing Kling 4.5 Preview | 45-Second AI Video on Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/pIOWIMgs_tM",
+   "at": "2026-12-16T08:23:11.832582+00:00",
+   "duration_s": 56,
+   "published": false,
+   "reason_if_low": "under 90s (56s)"
   }
  },
  "quota": {
-  "date": "2026-12-15",
-  "minutes": 63.08333333333333
+  "date": "2026-12-16",
+  "minutes": 21.383333333333333
  }
 }
