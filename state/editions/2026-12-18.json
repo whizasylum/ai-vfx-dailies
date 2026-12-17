@@ -1,0 +1,43 @@
+{
+  "verdict": "A quiet day dominated by arXiv papers and AWN trade filler; only one item (UNIT's AI-assisted Cold War Berlin build) has real pipeline substance, with a scattering of research worth a glance.",
+  "stories": [
+    {
+      "headline": "UNIT builds CG Cold War Berlin with AI-assisted tools for BBC's Honey",
+      "body": "London studio UNIT delivered over 100 shots for the six-part BBC spy series Honey, reconstructing 1960s West Berlin from historical maps using CG, matte painting and what the studio describes as AI-assisted tools, brought on late in the schedule. No specifics given on which tools or software, but it's a studio pipeline story with a concrete deliverable, now streaming on iPlayer.",
+      "why": "A working example of AI tooling folded into a conventional matte painting and CG environment pipeline under deadline pressure.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/unit-turns-bluescreen-cold-war-berlin-bbcs-honey",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082090-581900-1280.jpg?itok=L9mSuXgX"
+    },
+    {
+      "headline": "Stability AI lets users fine-tune Stable Audio 3 on their own sound",
+      "body": "Stability AI launched Signature Models, a feature letting users train a personalised adaptation of Stable Audio 3 on their own audio signature. Vendor says training takes minutes; no pricing, licence terms, or technical detail on the underlying method are given beyond the announcement post.",
+      "why": "Relevant only if the facility does custom sound design work and needs a quick licence/cost check before trying it.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "Stability AI",
+          "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 14286,
+    "output_tokens": 567
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

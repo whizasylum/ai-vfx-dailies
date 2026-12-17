@@ -1,76 +1,4 @@
 {
- "bb7b0e7c50": {
-  "headline": "Unreal Engine 6 drops Blueprints, Epic bets on AI to port visual scripting to Verse",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "bets",
-   "blueprint-dependent",
-   "blueprints",
-   "drops",
-   "engine",
-   "epic",
-   "migration",
-   "need",
-   "now.",
-   "pipelines",
-   "plan",
-   "port",
-   "scripting",
-   "studios"
-  ],
-  "at": "2026-11-26T01:29:46.052444+00:00"
- },
- "02ac470c59": {
-  "headline": "Luma AI adds Brand Kit and Character Library for consistent generation",
-  "sources": [
-   "Luma AI"
-  ],
-  "channel": "r",
-  "terms": [
-   "adoption.",
-   "before",
-   "brand",
-   "character",
-   "consistency",
-   "consistent",
-   "detail",
-   "generation",
-   "kit",
-   "library",
-   "luma",
-   "matter",
-   "needs",
-   "production"
-  ],
-  "at": "2026-11-26T01:29:46.052469+00:00"
- },
- "af2f871c14": {
-  "headline": "LTX makes the case for on-premise deployment of its video models",
-  "sources": [
-   "Lightricks / LTX"
-  ],
-  "channel": "b",
-  "terms": [
-   "all.",
-   "case",
-   "client",
-   "deciding",
-   "deployment",
-   "factor",
-   "ltx",
-   "on-prem",
-   "on-premise",
-   "studio",
-   "touch",
-   "video",
-   "whether",
-   "work"
-  ],
-  "at": "2026-11-26T01:29:46.052482+00:00"
- },
  "1238ab7c39": {
   "headline": "Lightricks publishes a set of LTX-2 IC-LoRA video-to-video tools: colorization, day-to-night, deblur, in/outpainting, detail refinement, cinemagraph",
   "sources": [
@@ -1246,5 +1174,53 @@
    "workflow"
   ],
   "at": "2026-12-16T23:46:43.437239+00:00"
+ },
+ "a97d48f3fd": {
+  "headline": "UNIT builds CG Cold War Berlin with AI-assisted tools for BBC's Honey",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "ai-assisted",
+   "bbc",
+   "berlin",
+   "builds",
+   "cold",
+   "conventional",
+   "deadline",
+   "environment",
+   "example",
+   "folded",
+   "honey",
+   "matte",
+   "painting",
+   "pipeline"
+  ],
+  "at": "2026-12-17T21:47:37.499557+00:00"
+ },
+ "32e10fb998": {
+  "headline": "Stability AI lets users fine-tune Stable Audio 3 on their own sound",
+  "sources": [
+   "Stability AI"
+  ],
+  "channel": "r",
+  "terms": [
+   "audio",
+   "before",
+   "check",
+   "cost",
+   "custom",
+   "design",
+   "does",
+   "facility",
+   "fine-tune",
+   "it.",
+   "lets",
+   "licence",
+   "needs",
+   "only"
+  ],
+  "at": "2026-12-17T21:47:37.499591+00:00"
  }
 }

@@ -9530,10 +9530,64 @@
    "duration_s": 34,
    "published": false,
    "reason_if_low": "under 90s (34s)"
+  },
+  "utPBP89dwRE": {
+   "title": "I built with Claude a local game-ready 3D AI Pipeline! (Free & Local)",
+   "channel": "PixelArtistry",
+   "url": "https://www.youtube.com/shorts/utPBP89dwRE",
+   "at": "2026-12-17T21:47:34.995734+00:00",
+   "duration_s": 33,
+   "published": false,
+   "reason_if_low": "under 90s (33s)"
+  },
+  "v7gDQf5fZ3M": {
+   "title": "ChatGPT Skydive: Can I Sculpt in Blender Just by Talking?",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/v7gDQf5fZ3M",
+   "at": "2026-12-17T21:47:35.358065+00:00",
+   "duration_s": 31,
+   "published": false,
+   "reason_if_low": "under 90s (31s)"
+  },
+  "W9seUAKnyMs": {
+   "title": "MiniMax M4 Beat Kimi K3.1 in My 3D Dragon Test - at 1/5 of Opus 5.5's Price",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/W9seUAKnyMs",
+   "at": "2026-12-17T21:47:35.436098+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "2T_9NgfWbMQ": {
+   "title": "My Brother's Bathtub Kart Has Working Suspension - Meshy AI Assets in Unity",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/2T_9NgfWbMQ",
+   "at": "2026-12-17T21:47:35.512855+00:00",
+   "duration_s": 31,
+   "published": false,
+   "reason_if_low": "under 90s (31s)"
+  },
+  "h_X2-RHfVXw": {
+   "title": "Is This the Most Realistic AI Video Yet? Meta's Muse Video 2 on Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/h_X2-RHfVXw",
+   "at": "2026-12-17T21:47:36.109768+00:00",
+   "duration_s": 70,
+   "published": false,
+   "reason_if_low": "under 90s (70s)"
+  },
+  "38f14vHSCFo": {
+   "title": "Ultimate AI Filmmaking Workshop By Higgsfield AI",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=38f14vHSCFo",
+   "at": "2026-12-17T21:47:36.216122+00:00",
+   "duration_s": 21190,
+   "published": false,
+   "reason_if_low": "over 40min cap (353min)"
   }
  },
  "quota": {
-  "date": "2026-12-16",
-  "minutes": 126.03333333333333
+  "date": "2026-12-17",
+  "minutes": 112.28333333333333
  }
 }
