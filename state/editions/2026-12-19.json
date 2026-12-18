@@ -1,0 +1,43 @@
+{
+  "verdict": "A thin day: mostly arXiv research-paper noise and SEO listicles, with one genuine studio-AI-pipeline story worth reading and nothing that demands a change of tools this week.",
+  "stories": [
+    {
+      "headline": "Framestore used AI-generated base geometry for a hand-animated Christmas short",
+      "body": "Framestore's Design Studio built its 2026 festive film 'Spare a Thought for Santa' starting from AI-generated base geometry and environments, which artists then refined, rigged and animated by hand. Directed by Ric Comline. This is a named studio describing a concrete hybrid pipeline (AI for blockout/environment generation, human rigging and animation on top) rather than a vague AI-adoption claim.",
+      "why": "Shows a working AI-plus-traditional pipeline split a studio actually shipped, not just a demo.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/framestore-mixes-hand-animation-and-ai-spare-thought-santa",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082095-spare-thought-santa-1-1280.jpg?itok=vAfTKI0N"
+    },
+    {
+      "headline": "MiniMax-H3 distilled LoRA checkpoint gains traction on Hugging Face",
+      "body": "A community distillation of MiniMax-H3 (text-to-video/audio, via the minimax-h3 library) has racked up over 72,000 downloads and 218 likes on Hugging Face, packaged with LoRA adapters for speed and detail control. Licence listed as 'other', so terms need checking before client use. No official vendor announcement accompanies this, it's a community-hosted variant.",
+      "why": "Confirms MiniMax-H3 tooling is maturing into deployable LoRA workflows, worth checking licence before studio use.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "HF text-to-video",
+          "url": "https://huggingface.co/ZhengmingYu/DMAD",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 14994,
+    "output_tokens": 600
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

@@ -1,33 +1,4 @@
 {
- "1238ab7c39": {
-  "headline": "Lightricks publishes a set of LTX-2 IC-LoRA video-to-video tools: colorization, day-to-night, deblur, in/outpainting, detail refinement, cinemagraph",
-  "sources": [
-   "HF Lightricks (LTX)",
-   "HF Lightricks (LTX)",
-   "HF Lightricks (LTX)",
-   "HF Lightricks (LTX)",
-   "HF Lightricks (LTX)",
-   "HF Lightricks (LTX)"
-  ],
-  "channel": "r",
-  "terms": [
-   "blocks",
-   "building",
-   "cinemagraph",
-   "cleanup.",
-   "colorization",
-   "comfyui",
-   "could",
-   "day-to-night",
-   "deblur",
-   "detail",
-   "ic-lora",
-   "lightricks",
-   "ltx-2",
-   "near-production-ready"
-  ],
-  "at": "2026-11-27T01:30:06.415229+00:00"
- },
  "2541d10877": {
   "headline": "MiniMax-H3 world-model variant spotted on Hugging Face with LoRA support",
   "sources": [
@@ -1222,5 +1193,53 @@
    "only"
   ],
   "at": "2026-12-17T21:47:37.499591+00:00"
+ },
+ "6c992d5e4c": {
+  "headline": "Framestore used AI-generated base geometry for a hand-animated Christmas short",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "actually",
+   "ai-generated",
+   "ai-plus-traditional",
+   "base",
+   "christmas",
+   "demo.",
+   "framestore",
+   "geometry",
+   "hand-animated",
+   "pipeline",
+   "short",
+   "shows",
+   "split",
+   "studio"
+  ],
+  "at": "2026-12-18T21:34:09.657426+00:00"
+ },
+ "fff313f833": {
+  "headline": "MiniMax-H3 distilled LoRA checkpoint gains traction on Hugging Face",
+  "sources": [
+   "HF text-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "before",
+   "checking",
+   "checkpoint",
+   "confirms",
+   "deployable",
+   "distilled",
+   "face",
+   "gains",
+   "hugging",
+   "licence",
+   "lora",
+   "maturing",
+   "minimax-h3",
+   "studio"
+  ],
+  "at": "2026-12-18T21:34:09.657457+00:00"
  }
 }

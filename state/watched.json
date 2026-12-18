@@ -9584,10 +9584,64 @@
    "duration_s": 21190,
    "published": false,
    "reason_if_low": "over 40min cap (353min)"
+  },
+  "yMLfwGE0dcM": {
+   "title": "I Had to Rebuild My AI 3D Characters in Blender",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/yMLfwGE0dcM",
+   "at": "2026-12-18T21:34:06.795238+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
+  },
+  "0wHqEFgVOhI": {
+   "title": "Fixing My Unreal Engine Lighting Took More Than One Prompt",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/0wHqEFgVOhI",
+   "at": "2026-12-18T21:34:06.886645+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
+  },
+  "S3mwnneWKmo": {
+   "title": "My Unreal Engine MMO Is Finally Playable Online",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/S3mwnneWKmo",
+   "at": "2026-12-18T21:34:06.996363+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "5v_K2RNEJnU": {
+   "title": "Meshy vs Tripo: Which One Got the Small Print Right?",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/5v_K2RNEJnU",
+   "at": "2026-12-18T21:34:07.091233+00:00",
+   "duration_s": 29,
+   "published": false,
+   "reason_if_low": "under 90s (29s)"
+  },
+  "KwTIzaOVReI": {
+   "title": "Seedance 2.6 and 2.6 Flash Are Live on Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/KwTIzaOVReI",
+   "at": "2026-12-18T21:34:07.429569+00:00",
+   "duration_s": 43,
+   "published": false,
+   "reason_if_low": "under 90s (43s)"
+  },
+  "PTlgLtYLaeY": {
+   "title": "AI Anime With Up to 6 References | Kling 4.5 on Higgsfield",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/PTlgLtYLaeY",
+   "at": "2026-12-18T21:34:07.720437+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
   }
  },
  "quota": {
-  "date": "2026-12-17",
-  "minutes": 112.28333333333333
+  "date": "2026-12-18",
+  "minutes": 48.38333333333333
  }
 }
