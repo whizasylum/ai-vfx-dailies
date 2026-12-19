@@ -1,52 +1,4 @@
 {
- "2541d10877": {
-  "headline": "MiniMax-H3 world-model variant spotted on Hugging Face with LoRA support",
-  "sources": [
-   "HF image-to-video"
-  ],
-  "channel": "r",
-  "terms": [
-   "becoming",
-   "comfyui",
-   "confirms",
-   "ecosystem",
-   "face",
-   "hugging",
-   "live",
-   "lora",
-   "minimax-h3",
-   "open",
-   "pipelines.",
-   "spotted",
-   "support",
-   "tracking"
-  ],
-  "at": "2026-11-28T01:02:50.597744+00:00"
- },
- "fdb6c68757": {
-  "headline": "Cascadeur 2026.3 adds MetaHuman face support and lets Claude Code edit scenes directly",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "r",
-  "terms": [
-   "agent-editable",
-   "animation",
-   "cascadeur",
-   "claude",
-   "code",
-   "directly",
-   "edit",
-   "face",
-   "integration",
-   "lets",
-   "metahuman",
-   "pattern",
-   "pipeline.",
-   "proven"
-  ],
-  "at": "2026-11-28T01:02:50.597776+00:00"
- },
  "e699d566bc": {
   "headline": "OctaneRender 2027.1 adds neural rendering, SDF-to-mesh baking, new Physical Optics material",
   "sources": [
@@ -1241,5 +1193,29 @@
    "studio"
   ],
   "at": "2026-12-18T21:34:09.657457+00:00"
+ },
+ "9e3a40be0d": {
+  "headline": "MiniMax-H3 fine-tune adds HDR and singularity-style outputs, over a million downloads",
+  "sources": [
+   "HF image-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "comfyui",
+   "downloads",
+   "ecosystem",
+   "fine-tune",
+   "hdr",
+   "indicates",
+   "maturing",
+   "million",
+   "minimax-h3",
+   "outputs",
+   "over",
+   "singularity-style",
+   "support",
+   "tracking"
+  ],
+  "at": "2026-12-19T20:50:35.216598+00:00"
  }
 }

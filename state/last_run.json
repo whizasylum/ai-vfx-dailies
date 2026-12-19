@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T21:34:10.934497+00:00",
+  "at": "2026-12-19T20:50:37.435645+00:00",
   "ratings": {
     "total": 61,
     "up": 59,
@@ -7,27 +7,21 @@
     "sources_adjusted": 10,
     "terms_learned": 12
   },
-  "raw": 197,
-  "candidates": 60,
-  "stories": 2,
+  "raw": 162,
+  "candidates": 21,
+  "stories": 1,
   "usage": {
-    "input_tokens": 14994,
-    "output_tokens": 600
+    "input_tokens": 5530,
+    "output_tokens": 347
   },
   "video_watch": {
-    "candidates": 14,
+    "candidates": 12,
     "watched": 0,
     "published": 0,
-    "rejected": 6,
+    "rejected": 2,
     "deferred": 0,
-    "errors": 6,
-    "already_watched": 2
+    "errors": 5,
+    "already_watched": 5
   },
-  "problems": [
-    {
-      "source": "postPerspective",
-      "type": "rss",
-      "error": "unparseable feed: <urlopen error [Errno 110] Connection timed out>"
-    }
-  ]
+  "problems": []
 }

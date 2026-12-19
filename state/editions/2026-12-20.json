@@ -1,0 +1,27 @@
+{
+  "verdict": "A quiet day dominated by SEO comparison spam and generic film-production coverage; only one item has real pipeline relevance.",
+  "stories": [
+    {
+      "headline": "MiniMax-H3 fine-tune adds HDR and singularity-style outputs, over a million downloads",
+      "body": "A community fine-tune of MiniMax-H3 (Apache-2.0 licence) tagged for text-to-video, image-to-video, video-to-video and reference-to-video has logged over a million downloads and 1,000+ likes on Hugging Face, with ComfyUI tags. Confirms MiniMax-H3 is seeing real community adoption and tooling beyond the base model, though this specific fine-tune's quality and production readiness are unverified.",
+      "why": "Indicates MiniMax-H3 ecosystem is maturing with ComfyUI support worth tracking for video workflows.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 5530,
+    "output_tokens": 347
+  },
+  "candidate_count": 21,
+  "editorial_stories": true
+}

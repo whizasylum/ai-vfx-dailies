@@ -9638,10 +9638,28 @@
    "duration_s": 32,
    "published": false,
    "reason_if_low": "under 90s (32s)"
+  },
+  "JAIPWC-5cVk": {
+   "title": "ChatGPT's New Skydive Tool Turned My Blender Screen Into a Tutorial",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/JAIPWC-5cVk",
+   "at": "2026-12-19T20:50:33.832261+00:00",
+   "duration_s": 31,
+   "published": false,
+   "reason_if_low": "under 90s (31s)"
+  },
+  "oSS64ch_Azc": {
+   "title": "RUN:TIME Sakuga | $200,000 Prize Pool, 23 Winners",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/oSS64ch_Azc",
+   "at": "2026-12-19T20:50:34.257895+00:00",
+   "duration_s": 36,
+   "published": false,
+   "reason_if_low": "under 90s (36s)"
   }
  },
  "quota": {
-  "date": "2026-12-18",
-  "minutes": 48.38333333333333
+  "date": "2026-12-19",
+  "minutes": 71.15
  }
 }
