@@ -1,0 +1,27 @@
+{
+  "verdict": "A quiet day: nothing here clears the bar for a working VFX pipeline, mostly thin model-card listings and a legacy VFX puff piece.",
+  "stories": [
+    {
+      "headline": "SCAIL-2 pose-driven character animation model released under MIT licence",
+      "body": "zai-org published SCAIL-2, an image-to-video model for pose-driven character animation, under an MIT licence on Hugging Face. It has gathered over 15,000 downloads since its mid-2026 debut. No further technical detail, VRAM requirements, or integration notes are available beyond the model card itself, so practical usability for a production pipeline is unconfirmed.",
+      "why": "A permissively licensed, free character-animation model is worth a quick evaluation if details firm up.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/zai-org/SCAIL-2",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 2783,
+    "output_tokens": 307
+  },
+  "candidate_count": 5,
+  "editorial_stories": true
+}

@@ -9656,10 +9656,19 @@
    "duration_s": 36,
    "published": false,
    "reason_if_low": "under 90s (36s)"
+  },
+  "ogegl6S9Kc4": {
+   "title": "Introducing Anime Studio | Unlimited for up to 14 Days",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/ogegl6S9Kc4",
+   "at": "2026-12-20T21:02:13.100535+00:00",
+   "duration_s": 71,
+   "published": false,
+   "reason_if_low": "under 90s (71s)"
   }
  },
  "quota": {
-  "date": "2026-12-19",
-  "minutes": 71.15
+  "date": "2026-12-20",
+  "minutes": 82.96666666666667
  }
 }
