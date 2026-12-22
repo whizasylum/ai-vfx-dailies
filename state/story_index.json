@@ -1,76 +1,4 @@
 {
- "e699d566bc": {
-  "headline": "OctaneRender 2027.1 adds neural rendering, SDF-to-mesh baking, new Physical Optics material",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "r",
-  "terms": [
-   "affect",
-   "baking",
-   "could",
-   "lookdev",
-   "material",
-   "neural",
-   "octane",
-   "octanerender",
-   "optics",
-   "physical",
-   "renderer-level",
-   "rendering",
-   "sdf",
-   "sdf-to-mesh"
-  ],
-  "at": "2026-12-01T08:20:45.772044+00:00"
- },
- "3bd99325a5": {
-  "headline": "Cinema 4D 2027.1 adds Agentic licenses and ties into Maxon's new generative AI platform",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "r",
-  "terms": [
-   "affects",
-   "agentic",
-   "c4d",
-   "cinema",
-   "client",
-   "generative",
-   "licence",
-   "licenses",
-   "maxon",
-   "platform",
-   "stays",
-   "tie-in",
-   "tier",
-   "ties"
-  ],
-  "at": "2026-12-01T08:20:45.772068+00:00"
- },
- "d2727d9e42": {
-  "headline": "METATAILOR 3.0 adds real-time rigidity brush and a Blender plugin for cloth rigging",
-  "sources": [
-   "80 Level"
-  ],
-  "channel": "r",
-  "terms": [
-   "blender",
-   "brush",
-   "cloth",
-   "could",
-   "cut",
-   "dcc-integrated",
-   "garment",
-   "metatailor",
-   "plugin",
-   "real-time",
-   "rigging",
-   "rigidity",
-   "scope.",
-   "time"
-  ],
-  "at": "2026-12-01T08:20:45.772080+00:00"
- },
  "2e917bfb29": {
   "headline": "Kling 4.0 now outputs 4K with 10-bit HDR, no upscale pass needed",
   "sources": [
@@ -1289,5 +1217,53 @@
    "tooling"
   ],
   "at": "2026-12-22T00:02:43.671216+00:00"
+ },
+ "38987fd080": {
+  "headline": "Blender Foundation raises \u20ac270,000 in annual fundraiser for 2027",
+  "sources": [
+   "Blender"
+  ],
+  "channel": "b",
+  "terms": [
+   "annual",
+   "any",
+   "blender",
+   "dcc",
+   "depending",
+   "foundation",
+   "funding",
+   "fundraiser",
+   "matters",
+   "mixed",
+   "pipeline.",
+   "raises",
+   "stability",
+   "studio"
+  ],
+  "at": "2026-12-22T22:43:18.424648+00:00"
+ },
+ "876a270943": {
+  "headline": "ILM VFX and animation supervisors detail work on Whalefall",
+  "sources": [
+   "Art of VFX"
+  ],
+  "channel": "b",
+  "terms": [
+   "actionable",
+   "animation",
+   "background",
+   "context",
+   "current",
+   "detail",
+   "detail.",
+   "ilm",
+   "limited",
+   "pipeline",
+   "slate",
+   "supervisors",
+   "vfx",
+   "whalefall"
+  ],
+  "at": "2026-12-22T22:43:18.424676+00:00"
  }
 }

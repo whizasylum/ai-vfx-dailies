@@ -1,0 +1,43 @@
+{
+  "verdict": "A quiet day: mostly arXiv research-paper noise, SEO blog posts from LTX/Luma, and VFX trade-press interviews with no new tooling to act on.",
+  "stories": [
+    {
+      "headline": "Blender Foundation raises €270,000 in annual fundraiser for 2027",
+      "body": "The Blender Foundation closed its annual fundraiser at €270,000 to fund development through 2027. No specific roadmap commitments or feature details were given in the announcement itself, but sustained funding keeps core development, including Cycles, Hydra/USD support, and Grease Pencil work, on track for a tool many pipelines already rely on for free.",
+      "why": "Funding stability matters for any studio depending on Blender in a mixed DCC pipeline.",
+      "channel": "b",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "Blender",
+          "url": "https://www.blender.org/news/blender-2027-fundraiser-results",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "ILM VFX and animation supervisors detail work on Whalefall",
+      "body": "Art of VFX interviewed ILM's David Seager, Gabriel Reichle and Matt Shumway about the visual effects and animation work on Whalefall. The piece covers supervisor backgrounds and project approach rather than specific tool or pipeline detail. Useful as a read on ILM's current creature/water-heavy project but thin on technical specifics a pipeline TD could act on.",
+      "why": "Background context on ILM's current slate, limited actionable pipeline detail.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Art of VFX",
+          "url": "https://www.artofvfx.com/whalefall-david-seager-gabriel-reichle-vfx-supervisors-matt-shumway-animation-supervisor-ilm",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 13327,
+    "output_tokens": 545
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}
