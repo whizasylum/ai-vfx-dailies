@@ -1241,5 +1241,53 @@
    "scail-2"
   ],
   "at": "2026-12-20T21:02:14.121150+00:00"
+ },
+ "435aeccc70": {
+  "headline": "MiniMax-H3 image-to-video LoRA variant posted to Hugging Face with ComfyUI tags",
+  "sources": [
+   "HF image-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "another",
+   "comfyui",
+   "community",
+   "face",
+   "getting",
+   "hugging",
+   "image-to-video",
+   "in-house",
+   "lora",
+   "minimax-h3",
+   "pipelines.",
+   "posted",
+   "real",
+   "sign"
+  ],
+  "at": "2026-12-22T00:02:43.671191+00:00"
+ },
+ "f4d9062c32": {
+  "headline": "Luma AI launches Build, a third-party app marketplace for its generation tools",
+  "sources": [
+   "Luma AI"
+  ],
+  "channel": "r",
+  "terms": [
+   "api",
+   "app",
+   "build",
+   "could",
+   "extend",
+   "generation",
+   "luma",
+   "marketplace",
+   "reach",
+   "studio",
+   "terms",
+   "third-party",
+   "today.",
+   "tooling"
+  ],
+  "at": "2026-12-22T00:02:43.671216+00:00"
  }
 }

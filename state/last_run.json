@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T21:02:15.522330+00:00",
+  "at": "2026-12-22T00:02:45.225966+00:00",
   "ratings": {
     "total": 61,
     "up": 59,
@@ -7,21 +7,32 @@
     "sources_adjusted": 10,
     "terms_learned": 12
   },
-  "raw": 132,
-  "candidates": 5,
-  "stories": 1,
+  "raw": 158,
+  "candidates": 55,
+  "stories": 2,
   "usage": {
-    "input_tokens": 2783,
-    "output_tokens": 307
+    "input_tokens": 11381,
+    "output_tokens": 733
   },
   "video_watch": {
     "candidates": 6,
     "watched": 0,
     "published": 0,
-    "rejected": 1,
+    "rejected": 3,
     "deferred": 0,
-    "errors": 4,
-    "already_watched": 1
+    "errors": 3,
+    "already_watched": 0
   },
-  "problems": []
+  "problems": [
+    {
+      "source": "postPerspective",
+      "type": "rss",
+      "error": "unparseable feed: <urlopen error [Errno 110] Connection timed out>"
+    },
+    {
+      "source": "arXiv cs.CV (generative video)",
+      "type": "arxiv",
+      "error": "Client error '429 Too Many Requests' for url 'https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+%28abs%3A%22video+generation%22+OR+abs%3A%22video+diffusion%22+OR+abs%3A%22neural+rendering%22+OR+abs%3A%22gaussian+splatting%22%29&sortBy=submittedDate&sortOrder=descending&max_results=40'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    }
+  ]
 }

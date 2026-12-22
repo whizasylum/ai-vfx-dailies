@@ -9665,10 +9665,37 @@
    "duration_s": 71,
    "published": false,
    "reason_if_low": "under 90s (71s)"
+  },
+  "8m2xg4GdbSQ": {
+   "title": "\ud83d\udd34 Live - Claude Opus 5.6 Is Here, Testing It in 3D & Games",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/watch?v=8m2xg4GdbSQ",
+   "at": "2026-12-22T00:02:42.325299+00:00",
+   "duration_s": 13461,
+   "published": false,
+   "reason_if_low": "over 40min cap (224min)"
+  },
+  "gdy1ziOBVvQ": {
+   "title": "GPT-Ada | #1 for Code to Video on Higgsfield Arena",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/gdy1ziOBVvQ",
+   "at": "2026-12-22T00:02:42.586995+00:00",
+   "duration_s": 73,
+   "published": false,
+   "reason_if_low": "under 90s (73s)"
+  },
+  "FSIoNTgsoM8": {
+   "title": "Higgsfield x Claude Opus 5.6 for Meta Ads | Muse Video 2",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/FSIoNTgsoM8",
+   "at": "2026-12-22T00:02:42.673488+00:00",
+   "duration_s": 70,
+   "published": false,
+   "reason_if_low": "under 90s (70s)"
   }
  },
  "quota": {
-  "date": "2026-12-20",
-  "minutes": 82.96666666666667
+  "date": "2026-12-22",
+  "minutes": 69.43333333333334
  }
 }

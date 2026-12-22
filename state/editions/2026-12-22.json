@@ -1,0 +1,43 @@
+{
+  "verdict": "A quiet day: mostly studio PR and generic ML papers with little direct pipeline relevance, plus one ComfyUI-deployable model update and a Luma product announcement worth a glance.",
+  "stories": [
+    {
+      "headline": "MiniMax-H3 image-to-video LoRA variant posted to Hugging Face with ComfyUI tags",
+      "body": "A community checkpoint built on Comfy-Org's MiniMax-H3 (\"cleantie-v2Sing-hybrid\") has racked up over 71,000 downloads on Hugging Face, tagged for ComfyUI image-to-video and first/last-frame workflows. Licence is listed as \"other\", not a standard permissive licence, so usability on client work needs checking before adoption. Single-file diffusion format suggests drop-in ComfyUI deployment.",
+      "why": "Another sign MiniMax-H3 workflows are getting real community traction for in-house ComfyUI pipelines.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/sandpies/cleantie-v2Sing-hybrid",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Luma AI launches Build, a third-party app marketplace for its generation tools",
+      "body": "Luma AI announced \"Luma Build\", described as an app store letting creatives build and distribute tools on top of Luma's generation stack. No technical detail yet on APIs, licensing terms for commercial use, or whether outputs remain usable on client work. Vendor announcement only, so capabilities and availability are unverified.",
+      "why": "Could extend Luma's reach into studio tooling if the API terms are workable, but unproven today.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Luma AI",
+          "url": "https://lumalabs.ai/news/introducing-luma-build",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 11381,
+    "output_tokens": 733
+  },
+  "candidate_count": 55,
+  "editorial_stories": true
+}
