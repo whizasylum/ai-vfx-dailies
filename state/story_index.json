@@ -1,100 +1,4 @@
 {
- "2e917bfb29": {
-  "headline": "Kling 4.0 now outputs 4K with 10-bit HDR, no upscale pass needed",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "r",
-  "terms": [
-   "already",
-   "any",
-   "bit",
-   "hdr",
-   "hdr-conform",
-   "kling",
-   "needed",
-   "output.",
-   "outputs",
-   "pass",
-   "pipeline",
-   "removes",
-   "step",
-   "upscale"
-  ],
-  "at": "2026-12-02T14:51:16.532469+00:00"
- },
- "4d5fa69e80": {
-  "headline": "ComfyUI v0.47.0 adds partner nodes for Tripo, Ideogram 4.6, and Creatify",
-  "sources": [
-   "ComfyUI"
-  ],
-  "channel": "r",
-  "terms": [
-   "additions",
-   "already",
-   "comfy",
-   "comfyui",
-   "creatify",
-   "direct",
-   "ideogram",
-   "nodes",
-   "partner",
-   "pipelines.",
-   "production",
-   "run",
-   "studios",
-   "tripo"
-  ],
-  "at": "2026-12-02T14:51:16.532493+00:00"
- },
- "81e67d7bee": {
-  "headline": "Evercast Presenter adds interactive 3D streaming via Miris integration",
-  "sources": [
-   "postPerspective"
-  ],
-  "channel": "r",
-  "terms": [
-   "assets",
-   "change",
-   "client",
-   "could",
-   "evercast",
-   "happens",
-   "integration",
-   "interactive",
-   "miris",
-   "presenter",
-   "promised.",
-   "remote",
-   "review",
-   "streaming"
-  ],
-  "at": "2026-12-02T14:51:16.532502+00:00"
- },
- "71405e64ef": {
-  "headline": "Graswald's TEXTUR 1 fashion imagery tool built on FLUX 3",
-  "sources": [
-   "Black Forest Labs"
-  ],
-  "channel": "r",
-  "terms": [
-   "being",
-   "built",
-   "cases.",
-   "fashion",
-   "flux",
-   "garment-accurate",
-   "graswald",
-   "image",
-   "imagery",
-   "productized",
-   "signals",
-   "textur",
-   "texture",
-   "tracking"
-  ],
-  "at": "2026-12-02T14:51:16.532512+00:00"
- },
  "6e028e7caf": {
   "headline": "BOT VFX used generative AI alongside CG to deliver 300 shots in 17 weeks on Young Washington",
   "sources": [
@@ -1265,5 +1169,54 @@
    "whalefall"
   ],
   "at": "2026-12-22T22:43:18.424676+00:00"
+ },
+ "47c8b33940": {
+  "headline": "OpenAI previews editable AI animation tool under 'Animating Worlds'",
+  "sources": [
+   "OpenAI"
+  ],
+  "channel": "r",
+  "terms": [
+   "animating",
+   "animation",
+   "api",
+   "controllable",
+   "direction",
+   "editable",
+   "form.",
+   "matters",
+   "openai",
+   "output",
+   "plugin",
+   "previews",
+   "reaches",
+   "signals"
+  ],
+  "at": "2026-12-23T22:34:04.829795+00:00"
+ },
+ "917cc7e795": {
+  "headline": "Framestore details year-long virtual production build for Project Hail Mary",
+  "sources": [
+   "Animation World Network",
+   "befores & afters"
+  ],
+  "channel": "b",
+  "terms": [
+   "benchmark",
+   "build",
+   "builds",
+   "camera-interface",
+   "comparable",
+   "custom",
+   "details",
+   "framestore",
+   "hail",
+   "help",
+   "in-house.",
+   "mary",
+   "numbers",
+   "production"
+  ],
+  "at": "2026-12-23T22:34:04.829828+00:00"
  }
 }

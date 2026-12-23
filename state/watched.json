@@ -9836,10 +9836,64 @@
    "duration_s": 85,
    "published": false,
    "reason_if_low": "under 90s (85s)"
+  },
+  "MRGUE6c8Zts": {
+   "title": "New Course: Gsplats101",
+   "channel": "Entagma",
+   "url": "https://www.youtube.com/shorts/MRGUE6c8Zts",
+   "at": "2026-12-23T22:34:03.051914+00:00",
+   "duration_s": 27,
+   "published": false,
+   "reason_if_low": "under 90s (27s)"
+  },
+  "i0qexlo-6Ck": {
+   "title": "GPT-6.3 Astra Alone vs With Aura: Same Racing Game, $3.90 vs $4.02",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/i0qexlo-6Ck",
+   "at": "2026-12-23T22:34:03.164812+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
+  },
+  "xhr9YSW9Nrg": {
+   "title": "GPT-6.3 Astra vs Astra + Aura: $1.5 More, Much Better Game",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/xhr9YSW9Nrg",
+   "at": "2026-12-23T22:34:03.256824+00:00",
+   "duration_s": 29,
+   "published": false,
+   "reason_if_low": "under 90s (29s)"
+  },
+  "MqIA13jx-Tc": {
+   "title": "I Gave GPT-6.3 Astra and Aura 24 Hours to Make a Pirate Game",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/MqIA13jx-Tc",
+   "at": "2026-12-23T22:34:03.365683+00:00",
+   "duration_s": 31,
+   "published": false,
+   "reason_if_low": "under 90s (31s)"
+  },
+  "Wi1Z0E-D4jU": {
+   "title": "New Claude Opus 5.6 Made This RTS Game From 1 Prompt",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/Wi1Z0E-D4jU",
+   "at": "2026-12-23T22:34:03.604476+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "7PG_z45KMiA": {
+   "title": "Our $2 Million AI Filmmaking Workflow | Free 6-Hour Masterclass",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/7PG_z45KMiA",
+   "at": "2026-12-23T22:34:03.831704+00:00",
+   "duration_s": 59,
+   "published": false,
+   "reason_if_low": "under 90s (59s)"
   }
  },
  "quota": {
-  "date": "2026-12-22",
-  "minutes": 113.63333333333334
+  "date": "2026-12-23",
+  "minutes": 68.81666666666668
  }
 }

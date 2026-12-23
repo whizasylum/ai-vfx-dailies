@@ -1,0 +1,49 @@
+{
+  "verdict": "A quiet day: mostly academic arXiv papers with no tooling or availability, plus trade-press studio puff pieces; only a couple of items carry real pipeline relevance.",
+  "stories": [
+    {
+      "headline": "OpenAI previews editable AI animation tool under 'Animating Worlds'",
+      "body": "OpenAI posted a preview of a workflow letting artists generate and then edit animations with AI, rather than just accept raw generative output. Details are thin and vendor-supplied, no stated availability, pricing, or integration path into existing DCCs. Worth tracking as a signal of where OpenAI is pointing its video tools next, but nothing here is usable today.",
+      "why": "Signals OpenAI's direction toward editable, controllable animation output, which matters if it reaches API or plugin form.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/animating-worlds",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Framestore details year-long virtual production build for Project Hail Mary",
+      "body": "Framestore turned a planned six-week virtual production job into a year-long build at Shepperton Studios for Phil Lord and Christopher Miller's film. The team built a custom camera interface for cinematographer Greig Fraser, generating 60 hours of footage over 65 days. This is a concrete account of VP toolchain scope and duration on a major studio production, not a marketing recap.",
+      "why": "Real numbers on custom camera-interface VP scope help benchmark comparable builds in-house.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/framestore-breaks-down-virtual-production-project-hail-mary",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "befores & afters",
+          "url": "https://beforesandafters.com/2026/12/23/watch-this-vfx-reel-for-project-hail-mary",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082136-posterproject-hail-mary.jpg?itok=iEIu49I5"
+    }
+  ],
+  "usage": {
+    "input_tokens": 15090,
+    "output_tokens": 672
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}
