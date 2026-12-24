@@ -1,97 +1,4 @@
 {
- "6e028e7caf": {
-  "headline": "BOT VFX used generative AI alongside CG to deliver 300 shots in 17 weeks on Young Washington",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "alongside",
-   "bot",
-   "case",
-   "deliver",
-   "deliverable",
-   "demo.",
-   "documented",
-   "generative",
-   "lab",
-   "pressure",
-   "real",
-   "schedule",
-   "shots",
-   "under"
-  ],
-  "at": "2026-12-03T19:16:56.069668+00:00"
- },
- "60c4674200": {
-  "headline": "Black Forest Labs releases FLUX 3.1 Image",
-  "sources": [
-   "Black Forest Labs"
-  ],
-  "channel": "r",
-  "terms": [
-   "actionable",
-   "black",
-   "details",
-   "flux",
-   "forest",
-   "image",
-   "labs",
-   "licence",
-   "local-inference",
-   "once",
-   "surface",
-   "tracking",
-   "worth",
-   "yet."
-  ],
-  "at": "2026-12-03T19:16:56.069716+00:00"
- },
- "ab277d4cc6": {
-  "headline": "Chaos ships V-Ray 7.5 for Blender with added feature parity",
-  "sources": [
-   "CG Channel"
-  ],
-  "channel": "r",
-  "terms": [
-   "any",
-   "blender",
-   "chaos",
-   "dcc",
-   "direct",
-   "feature",
-   "houdini",
-   "mixed",
-   "parity",
-   "pipelines.",
-   "relevant",
-   "renderer",
-   "running",
-   "studio"
-  ],
-  "at": "2026-12-03T19:16:56.069732+00:00"
- },
- "abda287d3c": {
-  "headline": "GPU water solver HydroFX 2.0 released for Houdini",
-  "sources": [
-   "80 Level"
-  ],
-  "channel": "r",
-  "terms": [
-   "direct",
-   "even",
-   "gpu",
-   "houdini",
-   "hydrofx",
-   "plugin",
-   "reporting.",
-   "solver",
-   "thin",
-   "water",
-   "worth"
-  ],
-  "at": "2026-12-03T19:16:56.069743+00:00"
- },
  "095d715681": {
   "headline": "MiniMax-H3 gets a style-transfer LoRA with ComfyUI tags",
   "sources": [
@@ -1218,5 +1125,101 @@
    "production"
   ],
   "at": "2026-12-23T22:34:04.829828+00:00"
+ },
+ "8f896cd29e": {
+  "headline": "ComfyUI v0.50.0 adds quantized GEMM optimization and Qwen DFlash decoding support",
+  "sources": [
+   "ComfyUI"
+  ],
+  "channel": "r",
+  "terms": [
+   "comfyui",
+   "decoding",
+   "dflash",
+   "faster",
+   "gemm",
+   "hardware.",
+   "hip",
+   "inference",
+   "matter",
+   "memory-constrained",
+   "non-nvidia",
+   "optimization",
+   "quantized",
+   "qwen"
+  ],
+  "at": "2026-12-24T22:27:51.964836+00:00"
+ },
+ "8cb9a77cfb": {
+  "headline": "Mercenaries Engineering adds procedural character rigging to Rumba 3.0",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "character",
+   "cinematic",
+   "could",
+   "engineering",
+   "game",
+   "iteration",
+   "layer",
+   "linkage",
+   "live",
+   "mercenaries",
+   "procedural",
+   "real-time",
+   "rig",
+   "rigging"
+  ],
+  "at": "2026-12-24T22:27:51.964860+00:00"
+ },
+ "9da4f45bc9": {
+  "headline": "BOT VFX detailed greenery replacement and night cleanup work on Reacher spinoff Neagley",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "baseline",
+   "bot",
+   "cleanup",
+   "current",
+   "detailed",
+   "greenery",
+   "hand.",
+   "large-scale",
+   "neagley",
+   "night",
+   "reacher",
+   "replacement",
+   "shows",
+   "spinoff"
+  ],
+  "at": "2026-12-24T22:27:51.964873+00:00"
+ },
+ "44fd17873a": {
+  "headline": "Weta FX details animation and FX pipeline for Te K\u0101 and Te Fiti in live-action Moana",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "adaptation.",
+   "animation",
+   "character",
+   "concrete",
+   "detail",
+   "details",
+   "facility",
+   "fiti",
+   "fluid",
+   "high-profile",
+   "live-action",
+   "major",
+   "moana",
+   "pipeline"
+  ],
+  "at": "2026-12-24T22:27:51.964887+00:00"
  }
 }

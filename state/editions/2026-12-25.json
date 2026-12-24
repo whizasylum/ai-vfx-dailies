@@ -1,0 +1,75 @@
+{
+  "verdict": "A quiet holiday-week news day: mostly arXiv paper churn, AWN listicles, and seasonal filler, with only a handful of items worth the reader's time.",
+  "stories": [
+    {
+      "headline": "ComfyUI v0.50.0 adds quantized GEMM optimization and Qwen DFlash decoding support",
+      "body": "ComfyUI's latest release optimizes resident quantized weights for GEMM operations, adds support for bundled DFlash M8/M16 decoding for Qwen models, extends comfy-kitchen mesh ops to HIP alongside CUDA, and switches tokenizers to use the tokenizers library directly. Routine incremental update, open source, free to deploy in existing pipelines.",
+      "why": "Faster quantized inference and HIP support matter if running ComfyUI on non-Nvidia or memory-constrained hardware.",
+      "channel": "r",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "ComfyUI",
+          "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Mercenaries Engineering adds procedural character rigging to Rumba 3.0",
+      "body": "Rumba 3.0, the Maya-compatible animation tool, gains a new modular procedural rigging framework plus a live link to Unreal Engine. The tool targets animators who want rigging and real-time engine feedback without leaving a Maya-centric pipeline.",
+      "why": "A procedural rigging layer with live Unreal linkage could shortcut rig iteration for game and real-time cinematic work.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "BOT VFX detailed greenery replacement and night cleanup work on Reacher spinoff Neagley",
+      "body": "BOT VFX delivered 348 shots on the Prime Video series, swapping dried-out trees for CG ones matched by species and silhouette in wide shots, plus night-time cleanup work. No AI tooling specifics given, this is a conventional CG environment-replacement breakdown.",
+      "why": "Shows current vendor technique baseline for large-scale vegetation replacement work studios still do by hand.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/bot-vfx-turns-dry-city-green-neagley",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082153-neagley-shot-1-1280.jpg?itok=mhbVxfPu"
+    },
+    {
+      "headline": "Weta FX details animation and FX pipeline for Te Kā and Te Fiti in live-action Moana",
+      "body": "VFX supervisor Stephen Unterfranz and animation supervisor Anneka Fris describe how Weta FX built the lava demon Te Kā, island goddess Te Fiti, and a personality-driven ocean without a face, aiming to make them 'the same, but new' versus the animated original. Now streaming on Disney+.",
+      "why": "Concrete character and fluid FX pipeline detail from a major facility on a high-profile live-action adaptation.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/moana-how-w-t-fx-turned-sock-puppet-sentient-wave",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082143-mna-t10028-1280.jpg?itok=VqYMIVir"
+    }
+  ],
+  "usage": {
+    "input_tokens": 13618,
+    "output_tokens": 1021
+  },
+  "candidate_count": 58,
+  "editorial_stories": true
+}
