@@ -10016,10 +10016,64 @@
    "duration_s": 44,
    "published": false,
    "reason_if_low": "under 90s (44s)"
+  },
+  "ItlTV0o3roM": {
+   "title": "Track Santa Live Tonight: The Craziest Free 3D Santa Tracker",
+   "channel": "Bilawal Sidhu",
+   "url": "https://www.youtube.com/shorts/ItlTV0o3roM",
+   "at": "2026-12-25T22:25:39.990642+00:00",
+   "duration_s": 38,
+   "published": false,
+   "reason_if_low": "under 90s (38s)"
+  },
+  "3BZbuwS2sek": {
+   "title": "Track Santa Live in Your Browser Using God's Eye View",
+   "channel": "Bilawal Sidhu",
+   "url": "https://www.youtube.com/shorts/3BZbuwS2sek",
+   "at": "2026-12-25T22:25:40.062823+00:00",
+   "duration_s": 34,
+   "published": false,
+   "reason_if_low": "under 90s (34s)"
+  },
+  "N4Be_8OKRfY": {
+   "title": "Add Sound Effects in Claude Opus 5.6 | Higgsfield MCP x Epidemic Sound",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/N4Be_8OKRfY",
+   "at": "2026-12-25T22:25:40.144633+00:00",
+   "duration_s": 51,
+   "published": false,
+   "reason_if_low": "under 90s (51s)"
+  },
+  "Xfd-BoSUuDQ": {
+   "title": "Higgsfield x Claude Opus 5.6 | CGI and VFX",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/Xfd-BoSUuDQ",
+   "at": "2026-12-25T22:25:40.695588+00:00",
+   "duration_s": 53,
+   "published": false,
+   "reason_if_low": "under 90s (53s)"
+  },
+  "S5np1FZg_E4": {
+   "title": "Can GPT-Ada Guess the Drawing Just by Watching the Artist\u2019s Hand?",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/S5np1FZg_E4",
+   "at": "2026-12-25T22:25:40.765560+00:00",
+   "duration_s": 45,
+   "published": false,
+   "reason_if_low": "under 90s (45s)"
+  },
+  "xHNZOssjHKA": {
+   "title": "Higgsfield API Christmas Sale | Up to 55% Off",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/xHNZOssjHKA",
+   "at": "2026-12-25T22:25:40.839957+00:00",
+   "duration_s": 27,
+   "published": false,
+   "reason_if_low": "under 90s (27s)"
   }
  },
  "quota": {
-  "date": "2026-12-24",
-  "minutes": 50.016666666666666
+  "date": "2026-12-25",
+  "minutes": 2.5833333333333335
  }
 }

@@ -1,0 +1,87 @@
+{
+  "verdict": "A quiet day: mostly raw arXiv preprints with no tooling or production relevance, plus a scattering of entertainment-trade filler. Nothing here demands action this week.",
+  "stories": [
+    {
+      "headline": "No production-relevant releases or pipeline integrations today",
+      "body": "Today's feed was dominated by unreviewed arXiv preprints on Gaussian splat compression, video world models, and robot simulation, none with released code, weights, or DCC integration. The remainder was animation industry trade news (job listings, streaming dates, a gaming year-in-review) with no technical substance for a pipeline TD. Nothing met the bar for controllable generation, open-weight releases, or studio tooling disclosed in enough detail to act on.",
+      "why": "Nothing here changes what you build or deploy this week.",
+      "channel": "g",
+      "confidence": "high",
+      "sources": [
+        {
+          "name": "arXiv cs.CV (generative video)",
+          "url": "https://arxiv.org/abs/2612.41138v1",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "arXiv cs.CV (generative video)",
+          "url": "https://arxiv.org/abs/2612.40948v1",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "arXiv cs.CV (generative video)",
+          "url": "https://arxiv.org/abs/2612.41068v1",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Hugging Face daily papers",
+          "url": "https://huggingface.co/papers/2612.41443",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Hugging Face daily papers",
+          "url": "https://huggingface.co/papers/2612.39800",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "arXiv cs.CV (generative video)",
+          "url": "https://arxiv.org/abs/2612.40964v1",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Hugging Face daily papers",
+          "url": "https://huggingface.co/papers/2612.39578",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/awn-studio-jobs-roundup-december-25-38-animation-and-vfx-openings-worldwide",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/lucky-rabbit-back-disney-drops-disneys-oswald-trailer",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/viz-media-sets-one-punch-man-season-3-part-2-streaming-date",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "80 Level",
+          "url": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082154-leadjobsroundupstudio20261225.png?itok=naiojLRb"
+    }
+  ],
+  "usage": {
+    "input_tokens": 10736,
+    "output_tokens": 352
+  },
+  "candidate_count": 41,
+  "editorial_stories": true
+}
