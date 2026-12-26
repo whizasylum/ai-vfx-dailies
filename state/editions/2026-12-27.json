@@ -1,0 +1,10 @@
+{
+  "verdict": "A quiet day: only two unrelated ML research papers with no production relevance, so the digest is effectively empty.",
+  "stories": [],
+  "usage": {
+    "input_tokens": 2132,
+    "output_tokens": 56
+  },
+  "candidate_count": 2,
+  "editorial_stories": false
+}

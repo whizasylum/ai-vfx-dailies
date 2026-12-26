@@ -10070,10 +10070,46 @@
    "duration_s": 27,
    "published": false,
    "reason_if_low": "under 90s (27s)"
+  },
+  "i7cGwjQCk64": {
+   "title": "This is what AI should be doing",
+   "channel": "Two Minute Papers",
+   "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+   "at": "2026-12-26T21:20:17.806391+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
+  },
+  "gizPI5W0L4g": {
+   "title": "OpenAI\u2019s GPT 6.3 Astra Is Getting Harder To Control",
+   "channel": "Two Minute Papers",
+   "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+   "at": "2026-12-26T21:20:17.909101+00:00",
+   "duration_s": 31,
+   "published": false,
+   "reason_if_low": "under 90s (31s)"
+  },
+  "eomVtwq9GE4": {
+   "title": "Claude Opus vs GPT Astra: 3D Helicopter Rescue",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/eomVtwq9GE4",
+   "at": "2026-12-26T21:20:18.779564+00:00",
+   "duration_s": 40,
+   "published": false,
+   "reason_if_low": "under 90s (40s)"
+  },
+  "d8Fatby3TXQ": {
+   "title": "Claude vs GPT-Ada: Same Prompt, 3D Snail Forest",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/d8Fatby3TXQ",
+   "at": "2026-12-26T21:20:19.149219+00:00",
+   "duration_s": 20,
+   "published": false,
+   "reason_if_low": "under 90s (20s)"
   }
  },
  "quota": {
-  "date": "2026-12-25",
-  "minutes": 2.5833333333333335
+  "date": "2026-12-26",
+  "minutes": 48.300000000000004
  }
 }
