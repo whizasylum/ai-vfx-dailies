@@ -1,0 +1,10 @@
+{
+  "verdict": "A near-empty news day; nothing here clears the bar for a working VFX pipeline reader.",
+  "stories": [],
+  "usage": {
+    "input_tokens": 2509,
+    "output_tokens": 51
+  },
+  "candidate_count": 4,
+  "editorial_stories": false
+}
