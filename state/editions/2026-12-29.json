@@ -1,0 +1,43 @@
+{
+  "verdict": "A quiet day: mostly SEO listicles, game-dev trivia, and arXiv paper noise, with one open-weight video model release worth a glance and nothing that changes a production pipeline this week.",
+  "stories": [
+    {
+      "headline": "MAGI-2 text-to-video model published on Hugging Face",
+      "body": "Sand AI's MAGI-2 is live on Hugging Face under a non-permissive 'other' licence, supporting text-to-video and image-to-video with a mixture-of-experts architecture and audio generation. It has 231 likes but zero downloads logged, and no benchmarks, VRAM figures, or pipeline integration details are given. Worth tracking once licence terms and inference cost are clarified, but not actionable yet.",
+      "why": "Licence ambiguity means it cannot be assumed usable on client work without checking terms first.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "HF text-to-video",
+          "url": "https://huggingface.co/sand-ai/MAGI-2",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Blade Runner 2099 cinematographer built camera kit around three original 1982 lenses",
+      "body": "Rob Hardy, cinematographer on Prime Video's Blade Runner 2099, had Panavision source three actual lenses used on Ridley Scott's 1982 film and built his camera package around them to match the original's sunshine-noir look. He discusses practical choices: shooting flying cars like real vehicles, lighting LAPD headquarters, and insisting on real sand for a sandstorm sequence.",
+      "why": "A concrete case study in matching legacy optical character through practical lens sourcing rather than digital emulation.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/vfxworld/how-lenses-ridley-scotts-original-shaped-blade-runner-2099",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082170-bldrs1ut103240903enocla00616r1-1280.jpg?itok=CdVofd-J"
+    }
+  ],
+  "usage": {
+    "input_tokens": 11840,
+    "output_tokens": 593
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

@@ -10133,10 +10133,46 @@
    "duration_s": 38,
    "published": false,
    "reason_if_low": "under 90s (38s)"
+  },
+  "ccE21uc5dFg": {
+   "title": "GPT-6.3 Astra Edited This AI Anime Dance Video to the Beat",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/ccE21uc5dFg",
+   "at": "2026-12-29T01:29:40.947514+00:00",
+   "duration_s": 36,
+   "published": false,
+   "reason_if_low": "under 90s (36s)"
+  },
+  "GHaL9mqyEjI": {
+   "title": "AI Anime Character in Blender: Before and After 6 Lighting Layers",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/GHaL9mqyEjI",
+   "at": "2026-12-29T01:29:41.036583+00:00",
+   "duration_s": 28,
+   "published": false,
+   "reason_if_low": "under 90s (28s)"
+  },
+  "MVKYISE9ghA": {
+   "title": "New Charakuru 2.0: Free AI Turns 1 Picture Into a 3D Anime Character",
+   "channel": "Stefan 3D AI",
+   "url": "https://www.youtube.com/shorts/MVKYISE9ghA",
+   "at": "2026-12-29T01:29:41.159442+00:00",
+   "duration_s": 35,
+   "published": false,
+   "reason_if_low": "under 90s (35s)"
+  },
+  "pgjzeE1sdh4": {
+   "title": "Claude Opus 5.6 vs 4.8: One Monkey, Two Versions",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/pgjzeE1sdh4",
+   "at": "2026-12-29T01:29:41.485234+00:00",
+   "duration_s": 31,
+   "published": false,
+   "reason_if_low": "under 90s (31s)"
   }
  },
  "quota": {
-  "date": "2026-12-27",
-  "minutes": 79.03333333333335
+  "date": "2026-12-29",
+  "minutes": 44.96666666666667
  }
 }
