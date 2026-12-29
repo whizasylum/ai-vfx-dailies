@@ -1,0 +1,59 @@
+{
+  "verdict": "A quiet day: mostly research-paper noise and listicle SEO content, with one genuine Houdini tool update and a legal takedown worth noting.",
+  "stories": [
+    {
+      "headline": "Modeler 27 ships for Houdini with reworked PolyPen, Brush and Soft Boolean tools",
+      "body": "Alexey Vanzhula released version 27 of Modeler, the third-party Houdini modeling toolkit. The update revamps the PolyPen and Brush tools and changes the Soft Boolean system. No pricing or licence change noted in the announcement; it remains a paid add-on for Houdini's modeling workflow.",
+      "why": "Direct Houdini toolset update, relevant if the studio relies on Modeler for hard-surface or asset work.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/alexey-vanzhula-releases-modeler-27-for-houdini",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Sony Music Japan takedown of AI-generated 103-minute Demon Slayer fan film",
+      "body": "Sony Music Japan shut down a feature-length fan film that completed the Demon Slayer manga's unadapted ending, made by solo creator Ezjie using Kling, Claude and other generative tools. The film drew more than 17 million views on X before removal. No new legal precedent stated, just a rights enforcement action against unlicensed use of IP with generative tools.",
+      "why": "Signals how rightsholders will respond to fan-made generative-AI features built on protected IP.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/sony-music-japan-shuts-down-feature-length-ai-demon-slayer-fan-film",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082175-leaddemonslayer-infinitycastle.jpg?itok=0m6BauBf"
+    },
+    {
+      "headline": "Terragen 4.9 and Terragen Sky 2026.12 released",
+      "body": "Planetside Software released Terragen 4.9 alongside a companion update, Terragen Sky 2026.12, its landscape and sky generation tools used in games and VFX. Specific new features are not detailed in the summary beyond the version bump; check release notes before planning a pipeline upgrade.",
+      "why": "Environment and sky generation tool update relevant to any production doing large-scale digital landscapes.",
+      "channel": "r",
+      "confidence": "low",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/planetside-software-releases-terragen-4-9-and-terragen-sky-2026-12",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 13324,
+    "output_tokens": 757
+  },
+  "candidate_count": 60,
+  "editorial_stories": true
+}

@@ -1,75 +1,4 @@
 {
- "671efd3c9b": {
-  "headline": "Reallusion launches Voice Performer, an audio-to-facial-animation engine in iClone",
-  "sources": [
-   "befores & afters"
-  ],
-  "channel": "r",
-  "terms": [
-   "animation",
-   "audio-to-facial-animation",
-   "automation",
-   "could",
-   "dcc",
-   "dialogue",
-   "engine",
-   "existing",
-   "facial",
-   "iclone",
-   "inside",
-   "passes.",
-   "performer",
-   "previs"
-  ],
-  "at": "2026-12-08T06:00:13.873649+00:00"
- },
- "a9185300b7": {
-  "headline": "AI VFX and relighting used on live-action Demon Slayer fan film",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "applicable",
-   "beeble-style",
-   "demon",
-   "directly",
-   "fan",
-   "film",
-   "footage",
-   "live-action",
-   "low-budget",
-   "passes.",
-   "practical",
-   "relighting",
-   "slayer",
-   "vfx"
-  ],
-  "at": "2026-12-08T06:00:13.873674+00:00"
- },
- "e246306113": {
-  "headline": "Nvidia updates Cosmos3 image-to-video model on Hugging Face",
-  "sources": [
-   "HF image-to-video"
-  ],
-  "channel": "r",
-  "terms": [
-   "clarification.",
-   "cosmos3",
-   "face",
-   "hugging",
-   "image-to-video",
-   "inference",
-   "license",
-   "local",
-   "nvidia",
-   "open-weight",
-   "pending",
-   "tracking",
-   "worth"
-  ],
-  "at": "2026-12-08T06:00:13.873687+00:00"
- },
  "e734846813": {
   "headline": "MiniMax-H3-Remix ComfyUI workflow updated on Hugging Face",
   "sources": [
@@ -1224,5 +1153,74 @@
    "lenses"
   ],
   "at": "2026-12-29T01:29:42.415118+00:00"
+ },
+ "a26f078098": {
+  "headline": "Modeler 27 ships for Houdini with reworked PolyPen, Brush and Soft Boolean tools",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "asset",
+   "boolean",
+   "brush",
+   "direct",
+   "hard-surface",
+   "houdini",
+   "modeler",
+   "polypen",
+   "relevant",
+   "relies",
+   "reworked",
+   "soft",
+   "studio",
+   "toolset"
+  ],
+  "at": "2026-12-29T23:01:24.948534+00:00"
+ },
+ "da288970f8": {
+  "headline": "Sony Music Japan takedown of AI-generated 103-minute Demon Slayer fan film",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "ai-generated",
+   "built",
+   "demon",
+   "fan",
+   "fan-made",
+   "features",
+   "film",
+   "generative-ai",
+   "ip.",
+   "japan",
+   "minute",
+   "music",
+   "protected",
+   "respond"
+  ],
+  "at": "2026-12-29T23:01:24.948559+00:00"
+ },
+ "1be03a2621": {
+  "headline": "Terragen 4.9 and Terragen Sky 2026.12 released",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "any",
+   "digital",
+   "doing",
+   "environment",
+   "generation",
+   "landscapes.",
+   "large-scale",
+   "production",
+   "relevant",
+   "sky",
+   "terragen"
+  ],
+  "at": "2026-12-29T23:01:24.948569+00:00"
  }
 }
