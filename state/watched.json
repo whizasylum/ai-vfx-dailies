@@ -10214,10 +10214,19 @@
    "duration_s": 19,
    "published": false,
    "reason_if_low": "under 90s (19s)"
+  },
+  "HkTPwAtEvs0": {
+   "title": "FAIRY TALES | The Darkest AI Anime | Higgsfield Originals (2026)",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=HkTPwAtEvs0",
+   "at": "2026-12-30T23:36:45.843747+00:00",
+   "duration_s": 3238,
+   "published": false,
+   "reason_if_low": "over 40min cap (53min)"
   }
  },
  "quota": {
-  "date": "2026-12-29",
-  "minutes": 77.61666666666666
+  "date": "2026-12-30",
+  "minutes": 22.51666666666667
  }
 }

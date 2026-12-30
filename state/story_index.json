@@ -1,100 +1,4 @@
 {
- "e734846813": {
-  "headline": "MiniMax-H3-Remix ComfyUI workflow updated on Hugging Face",
-  "sources": [
-   "HF image-to-video"
-  ],
-  "channel": "r",
-  "terms": [
-   "already-adopted",
-   "before",
-   "checking",
-   "comfyui",
-   "extends",
-   "face",
-   "hugging",
-   "licence",
-   "minimax-h3",
-   "minimax-h3-remix",
-   "need",
-   "pipeline",
-   "studio",
-   "terms"
-  ],
-  "at": "2026-12-09T03:12:14.950080+00:00"
- },
- "0c29cecf0c": {
-  "headline": "Pixar ships RenderMan 28 with hybrid XPU improvements",
-  "sources": [
-   "80 Level"
-  ],
-  "channel": "r",
-  "terms": [
-   "comparison",
-   "competing",
-   "direct",
-   "gains",
-   "hybrid",
-   "improvements",
-   "karma",
-   "major",
-   "pipelines.",
-   "pixar",
-   "point",
-   "renderer",
-   "rendering",
-   "renderman"
-  ],
-  "at": "2026-12-09T03:12:14.950107+00:00"
- },
- "4e1f9652ec": {
-  "headline": "DNEG details environment and FX breakdown for Rings of Power season 3",
-  "sources": [
-   "Art of VFX"
-  ],
-  "channel": "b",
-  "terms": [
-   "breakdown",
-   "concrete",
-   "details",
-   "dneg",
-   "environment",
-   "implied.",
-   "large-scale",
-   "power",
-   "rings",
-   "season",
-   "skimming",
-   "technique",
-   "tooling",
-   "worth"
-  ],
-  "at": "2026-12-09T03:12:14.950120+00:00"
- },
- "7bf242fcc2": {
-  "headline": "DeepMind-assisted short film trained custom video models on hand-painted concept art",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "art",
-   "concept",
-   "custom",
-   "custom-training",
-   "deepmind-assisted",
-   "film",
-   "hand-painted",
-   "named",
-   "released.",
-   "short",
-   "shows",
-   "studio-credible",
-   "style-matching",
-   "though"
-  ],
-  "at": "2026-12-09T03:12:14.950133+00:00"
- },
  "5a09dc82b6": {
   "headline": "Black Forest Labs releases FLUX 3.1 Video, a reference-to-video model",
   "sources": [
@@ -1222,5 +1126,74 @@
    "terragen"
   ],
   "at": "2026-12-29T23:01:24.948569+00:00"
+ },
+ "ad20cba25c": {
+  "headline": "PolyPen Houdini modeling tool ported to Blender",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "between",
+   "blender",
+   "cross-dcc",
+   "growing",
+   "houdini",
+   "modeling",
+   "parity",
+   "polypen",
+   "ported",
+   "porting",
+   "signals",
+   "workflows."
+  ],
+  "at": "2026-12-30T23:36:47.134959+00:00"
+ },
+ "c76facd9a6": {
+  "headline": "AMD Threadripper 9980X and 9970X reviewed for CG workloads",
+  "sources": [
+   "CG Channel"
+  ],
+  "channel": "r",
+  "terms": [
+   "amd",
+   "boutique",
+   "decisions",
+   "directly",
+   "farm-node",
+   "informs",
+   "purchasing",
+   "reviewed",
+   "studio.",
+   "threadripper",
+   "workloads",
+   "workstation"
+  ],
+  "at": "2026-12-30T23:36:47.134980+00:00"
+ },
+ "a5a64d28d7": {
+  "headline": "Digital Domain details previs-to-postvis workflow on Spielberg's 'Disclosure Day'",
+  "sources": [
+   "Animation World Network",
+   "Art of VFX"
+  ],
+  "channel": "b",
+  "terms": [
+   "day",
+   "details",
+   "digital",
+   "disclosure",
+   "domain",
+   "facility",
+   "film.",
+   "full-chain",
+   "major",
+   "pipeline",
+   "previs-to-postvis",
+   "scopes",
+   "shows",
+   "spielberg"
+  ],
+  "at": "2026-12-30T23:36:47.134990+00:00"
  }
 }

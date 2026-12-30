@@ -1,0 +1,65 @@
+{
+  "verdict": "A quiet day dominated by arXiv research chaff and AWN news-of-the-day filler; only a handful of items have real pipeline relevance.",
+  "stories": [
+    {
+      "headline": "PolyPen Houdini modeling tool ported to Blender",
+      "body": "PolyPen, previously a Houdini-only add-on for modeling, fixing and retopologizing meshes with a single tool, is now available for Blender. No pricing or licence detail given beyond availability. Relevant mainly to generalists and small studios running mixed Houdini/Blender toolsets rather than big-facility pipelines.",
+      "why": "Cross-DCC modeling tool porting signals growing tool parity between Houdini and Blender workflows.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/popular-houdini-modeling-tool-polypen-comes-to-blender",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "AMD Threadripper 9980X and 9970X reviewed for CG workloads",
+      "body": "CG Channel ran real-world benchmarks of AMD's top Threadripper 9000 HEDT CPUs across popular CG applications to assess whether the price premium is justified. This is a hardware procurement piece, not a software or pipeline change, but useful for anyone budgeting workstation or render-node refreshes.",
+      "why": "Directly informs workstation and farm-node purchasing decisions for a boutique studio.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "CG Channel",
+          "url": "https://www.cgchannel.com/2026/12/review-are-amds-threadripper-9980x-and-9970x-worth-the-money",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Digital Domain details previs-to-postvis workflow on Spielberg's 'Disclosure Day'",
+      "body": "Digital Domain's visualization team, led by Matt McClurg, handled roughly 400-500 shots spanning previs, techvis and postvis on Steven Spielberg's sci-fi feature, working under VFX supervisor Matthew Butler. The film is streaming on Peacock. Coverage is a studio profile, light on technical specifics of tools used, but gives a rare look at scale and department structure on a major show.\n",
+      "why": "Shows how a major facility scopes and staffs a full-chain visualization pipeline on a tentpole film.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/digital-domain-releases-disclosure-day-visualization-reel",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "Art of VFX",
+          "url": "https://www.artofvfx.com/disclosure-day-exploring-the-human-side-of-visual-storytelling-with-digital-domain",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082192-disclosure-day-viz-reel-thumb.jpg?itok=H3NQTA2x"
+    }
+  ],
+  "usage": {
+    "input_tokens": 13578,
+    "output_tokens": 785
+  },
+  "candidate_count": 56,
+  "editorial_stories": true
+}
