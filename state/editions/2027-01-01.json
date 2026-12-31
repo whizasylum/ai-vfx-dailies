@@ -1,0 +1,87 @@
+{
+  "verdict": "A quiet day: mostly arXiv paper noise and festival/awards news, but a genuine cluster of MiniMax-H3 tooling extensions and two solid studio breakdowns worth a look.",
+  "stories": [
+    {
+      "headline": "MiniMax-H3 gets a wave of community LoRAs and adapters for ComfyUI",
+      "body": "Three separate Hugging Face releases extend MiniMax-H3 image-to-video: AnimateDiff-style motion LoRAs (MIT, 39.6k downloads), an ORB360 card-spin camera-control LoRA (ref2va, novel-view), and a Motion-Adapter built on diffusers. All target ComfyUI workflows and build on the open MiniMax-H3 base, following the pattern of ComfyUI tooling the reader already flagged as useful. Licences vary: two are MIT, one is a custom 'other' licence worth checking before client use.",
+      "why": "Expands the open MiniMax-H3 toolchain with camera control and motion adapters usable directly in ComfyUI pipelines today.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/MATLOWAI/MiniMax-H3-ORB360-CardSpin",
+          "discussion": null,
+          "video": false
+        },
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/MATLOWAI/MiniMax-H3-Motion-Adapter",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Tencent releases Joi-C1-Avatar, an audio-driven talking-head model built on MiniMax-H3",
+      "body": "Tencent published Joi-C1-Avatar on Hugging Face, an image-to-video model for audio-conditioned lip-sync and talking-head generation, based on MiniMax-H3. Licence is listed as 'other' rather than a standard permissive licence, so usage terms need checking before production use. Supports English and Chinese. No download count yet logged, 64 likes at time of listing.",
+      "why": "Another lip-sync/avatar tool studios may test for ADR or dubbing-adjacent work, pending licence review.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "HF image-to-video",
+          "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Wylie Co. details 483 VFX shots built for Project Hail Mary",
+      "body": "Wylie Co. broke down its work on the Phil Lord/Christopher Miller sci-fi film, covering CG star maps through to 640 postvis shots. The film has returned to theaters in IMAX and select 70mm this month. Coverage is a studio-provided breakdown with specific shot counts and pipeline stages named.",
+      "why": "Concrete shot-count breakdown gives a benchmark for postvis-to-final VFX ratios on a major studio sci-fi production.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/wylie-co-breaks-down-its-483-vfx-shots-project-hail-mary",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082193-posterproject-hail-mary-wylie-co.jpg?itok=k_sr5NgU"
+    },
+    {
+      "headline": "BOT VFX reel shows digital limb replacement work on Reacher Season 4",
+      "body": "BOT VFX erased a stunt performer's safety rig and rebuilt her grip in a hanging sequence for Reacher Season 4, now streaming on Prime Video. The write-up is a studio reel breakdown rather than a technical paper, but it specifies the shot type (safety-rig removal, CG limb reconstruction) clearly.",
+      "why": "A concrete example of CG limb/rig-removal work, a recurring bread-and-butter task for pipeline TDs.",
+      "channel": "b",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "Animation World Network",
+          "url": "https://www.awn.com/news/cg-arm-does-heavy-lifting-bot-vfxs-reacher-season-4-reel",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": "https://www.awn.com/sites/default/files/styles/large_featured/public/image/attached/1082194-still1reacher-s4-bot-vfx-1280.jpg?itok=fVvb442F"
+    }
+  ],
+  "usage": {
+    "input_tokens": 12684,
+    "output_tokens": 1316
+  },
+  "candidate_count": 54,
+  "editorial_stories": true
+}

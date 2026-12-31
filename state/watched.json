@@ -10223,10 +10223,28 @@
    "duration_s": 3238,
    "published": false,
    "reason_if_low": "over 40min cap (53min)"
+  },
+  "tGOwS1ALy7A": {
+   "title": "Turning 2D Ray-Ban video into a 4D range replay",
+   "channel": "Bilawal Sidhu",
+   "url": "https://www.youtube.com/shorts/tGOwS1ALy7A",
+   "at": "2026-12-31T23:08:34.229054+00:00",
+   "duration_s": 26,
+   "published": false,
+   "reason_if_low": "under 90s (26s)"
+  },
+  "bkvr3OZtdRY": {
+   "title": "ChatGPT vs Claude: 3D Giant Squid Animation",
+   "channel": "Higgsfield AI",
+   "url": "https://www.youtube.com/shorts/bkvr3OZtdRY",
+   "at": "2026-12-31T23:08:34.499401+00:00",
+   "duration_s": 40,
+   "published": false,
+   "reason_if_low": "under 90s (40s)"
   }
  },
  "quota": {
-  "date": "2026-12-30",
-  "minutes": 22.51666666666667
+  "date": "2026-12-31",
+  "minutes": 21.366666666666667
  }
 }

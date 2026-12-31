@@ -1,77 +1,4 @@
 {
- "5a09dc82b6": {
-  "headline": "Black Forest Labs releases FLUX 3.1 Video, a reference-to-video model",
-  "sources": [
-   "Black Forest Labs"
-  ],
-  "channel": "r",
-  "terms": [
-   "allow",
-   "black",
-   "client",
-   "control",
-   "directly",
-   "flux",
-   "forest",
-   "labs",
-   "licence",
-   "previs",
-   "reference-to-video",
-   "relevant",
-   "restyle",
-   "shot"
-  ],
-  "at": "2026-12-10T07:21:24.767857+00:00"
- },
- "f90443991f": {
-  "headline": "ComfyUI v0.48.0 adds sparse attention, PAN2 text-to-video, and partner node updates",
-  "sources": [
-   "ComfyUI",
-   "HF text-to-video"
-  ],
-  "channel": "r",
-  "terms": [
-   "already",
-   "attention",
-   "comfyui",
-   "deployable",
-   "direct",
-   "node",
-   "pan2",
-   "partner",
-   "pipelines.",
-   "production",
-   "run",
-   "sparse",
-   "studios",
-   "text-to-video"
-  ],
-  "at": "2026-12-10T07:21:24.767888+00:00"
- },
- "a5b190a378": {
-  "headline": "Pixar recommends RenderMan 28's XPU renderer for all new productions",
-  "sources": [
-   "Animation World Network"
-  ],
-  "channel": "b",
-  "terms": [
-   "changes",
-   "cpu-gpu",
-   "going",
-   "hardware",
-   "hybrid",
-   "karma-adjacent",
-   "pipelines.",
-   "pixar",
-   "planning",
-   "production-default",
-   "productions",
-   "recommends",
-   "renderer",
-   "renderman"
-  ],
-  "at": "2026-12-10T07:21:24.767897+00:00"
- },
  "e353055518": {
   "headline": "Maxon ships Redshift 2027.1 with new Boolean Clipper and Fur updates",
   "sources": [
@@ -1195,5 +1122,103 @@
    "spielberg"
   ],
   "at": "2026-12-30T23:36:47.134990+00:00"
+ },
+ "a5466706d1": {
+  "headline": "MiniMax-H3 gets a wave of community LoRAs and adapters for ComfyUI",
+  "sources": [
+   "HF image-to-video",
+   "HF image-to-video",
+   "HF image-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "adapters",
+   "camera",
+   "comfyui",
+   "community",
+   "control",
+   "directly",
+   "expands",
+   "loras",
+   "minimax-h3",
+   "motion",
+   "open",
+   "pipelines",
+   "today.",
+   "toolchain"
+  ],
+  "at": "2026-12-31T23:08:35.183178+00:00"
+ },
+ "3b5f97cb3a": {
+  "headline": "Tencent releases Joi-C1-Avatar, an audio-driven talking-head model built on MiniMax-H3",
+  "sources": [
+   "HF image-to-video"
+  ],
+  "channel": "r",
+  "terms": [
+   "adr",
+   "another",
+   "audio-driven",
+   "avatar",
+   "built",
+   "dubbing-adjacent",
+   "joi-c1-avatar",
+   "licence",
+   "lip-sync",
+   "may",
+   "minimax-h3",
+   "pending",
+   "review.",
+   "studios"
+  ],
+  "at": "2026-12-31T23:08:35.183204+00:00"
+ },
+ "d911715a81": {
+  "headline": "Wylie Co. details 483 VFX shots built for Project Hail Mary",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "benchmark",
+   "breakdown",
+   "built",
+   "co.",
+   "concrete",
+   "details",
+   "gives",
+   "hail",
+   "major",
+   "mary",
+   "postvis-to-final",
+   "production.",
+   "project",
+   "ratios"
+  ],
+  "at": "2026-12-31T23:08:35.183220+00:00"
+ },
+ "fe7b286d13": {
+  "headline": "BOT VFX reel shows digital limb replacement work on Reacher Season 4",
+  "sources": [
+   "Animation World Network"
+  ],
+  "channel": "b",
+  "terms": [
+   "bot",
+   "bread-and-butter",
+   "concrete",
+   "digital",
+   "example",
+   "limb",
+   "pipeline",
+   "reacher",
+   "recurring",
+   "reel",
+   "replacement",
+   "rig-removal",
+   "season",
+   "shows"
+  ],
+  "at": "2026-12-31T23:08:35.183234+00:00"
  }
 }
