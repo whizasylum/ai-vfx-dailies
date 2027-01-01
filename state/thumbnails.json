@@ -307,6 +307,10 @@
     "2027-01-01": {
       "attempts": 1,
       "paused": true
+    },
+    "2027-01-02": {
+      "attempts": 1,
+      "paused": true
     }
   }
 }

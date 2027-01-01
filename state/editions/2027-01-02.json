@@ -1,0 +1,59 @@
+{
+  "verdict": "A quiet day: mostly academic arXiv papers and templated Luma AI blog-spam, with almost nothing that changes a pipeline this week.",
+  "stories": [
+    {
+      "headline": "MiniMax-H3 LoRA pack for video generation gains traction on Hugging Face",
+      "body": "A community LoRA collection for MiniMax-H3 (Hearmeman/minimax-h3-loras) has reached over 146,000 downloads and 216 likes, supporting text-to-video and image-to-video workflows with ComfyUI tags. Licence is listed as \"other\" rather than a standard permissive one, so check terms before client use. No new base model capability here, just continued community tooling around the existing MiniMax-H3 release.",
+      "why": "Confirms MiniMax-H3 plus LoRA workflows are becoming a real ComfyUI production option, but licence needs checking.",
+      "channel": "r",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "HF text-to-video",
+          "url": "https://huggingface.co/Hearmeman/minimax-h3-loras",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "ShadowFiend paper conditions video diffusion on HDR lighting tokens for shadow-consistent object insertion",
+      "body": "A new research paper, ShadowFiend, proposes conditioning a video diffusion model on estimated HDR lighting tokens to fix shadow and lighting consistency when inserting a 3D asset (in this case, vehicles) into real video along a tracked trajectory. It is aimed at driving-scene simulation, not general VFX compositing, and is a research result with no released code or model mentioned.",
+      "why": "Relevant precursor technique for relighting-aware comp insertion if it reaches general-purpose tools later.",
+      "channel": "g",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "arXiv cs.CV (generative video)",
+          "url": "https://arxiv.org/abs/2612.50313v1",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    },
+    {
+      "headline": "Triangle Splatting gets a post-training compression codec, shrinking files over 20x",
+      "body": "A new codec compresses trained Triangle Splatting models without needing original training images or cameras, achieving files 21.2x smaller on average across 13 scenes at a 0.28 dB PSNR cost, and 47.7% smaller than a JPEG XL baseline at matched quality. This addresses the hundreds-of-megabytes-per-scene problem that has limited splat deployment in production and streaming contexts.",
+      "why": "Smaller splat files make Gaussian/triangle splatting more practical to ship and stream in production pipelines.",
+      "channel": "g",
+      "confidence": "medium",
+      "sources": [
+        {
+          "name": "arXiv cs.GR",
+          "url": "https://arxiv.org/abs/2612.51081v1",
+          "discussion": null,
+          "video": false
+        }
+      ],
+      "image": null
+    }
+  ],
+  "usage": {
+    "input_tokens": 9724,
+    "output_tokens": 867
+  },
+  "candidate_count": 41,
+  "editorial_stories": true
+}

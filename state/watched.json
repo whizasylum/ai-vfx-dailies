@@ -10241,10 +10241,19 @@
    "duration_s": 40,
    "published": false,
    "reason_if_low": "under 90s (40s)"
+  },
+  "GaAU4czQCuc": {
+   "title": "I Rebuilt the Golden Temple in 3D From Videos Strangers Shot Years Apart",
+   "channel": "Bilawal Sidhu",
+   "url": "https://www.youtube.com/shorts/GaAU4czQCuc",
+   "at": "2027-01-01T23:12:58.600335+00:00",
+   "duration_s": 32,
+   "published": false,
+   "reason_if_low": "under 90s (32s)"
   }
  },
  "quota": {
-  "date": "2026-12-31",
-  "minutes": 21.366666666666667
+  "date": "2027-01-01",
+  "minutes": 17.65
  }
 }
